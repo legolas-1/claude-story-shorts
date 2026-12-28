@@ -1,0 +1,17 @@
+{
+  "moved": {"about": "still town models (ids of the take's layout MESHY_STATIC) that stand somewhere else with the SZ switch on: x, z, yaw (set.py town(); the people layer's twin of the move: src/engine/kits/seaside/places.ts MACHINE_1). machine_1 is the bathing machine that stood at (11.2, 0.6), in front of the ticket stall.", "machine_1": {"x": 21.5, "z": 0.7, "yaw": -0.08}},
+  "booth": {"x": 9.5, "z": -1.7, "yaw": -0.35, "about": "the ticket stall (booth23.py): its middle on the sand, three.js metres; yaw = rotY, 0 = the counter faces the land (+z). Move it here, then rebuild the .blend and export (out/BOOTH_NOTE.md)"},
+  "default": "morning",
+  "places": {
+    "morning": {"sun": ["#ffe2b8", 1.0], "fill": [null, 1.0], "amb": 1.0, "sky": null, "lights_on": [], "outdoor": true, "sun_from": [-8.2, 2.1, -8.8]},
+    "morning_sz": {"sun": ["#ffe2b8", 1.0], "fill": [null, 1.0], "amb": 1.0, "sky": null, "lights_on": [], "outdoor": true, "sun_from": [3.68, 6.88, 9.11]},
+    "squall": {"sun": ["#ffe4c4", 0.85], "fill": ["#a9c0de", 1.1], "amb": 0.9, "sky": ["#97a6b8", "#41597a"], "lights_on": [], "outdoor": true, "sun_from": [-2.0, 0.85, -11.6]},
+    "dawn": {"sun": ["#ffe2cc", 0.82], "fill": ["#a6c2ee", 1.3], "amb": 0.95, "sky": ["#e6e2e8", "#78a6d8"], "lights_on": [], "outdoor": true, "sun_from": [-10.0, 1.7, -6.2]},
+    "gold": {"sun": ["#ffc985", 1.1], "fill": [null, 1.0], "amb": 1.0, "sky": ["#f8d9b4", "#86b6e2"], "lights_on": [], "outdoor": true, "sun_from": [2.6, 2.3, -11.5]},
+    "afternoon": {"sun": ["#fff0d6", 1.0], "fill": [null, 1.0], "amb": 1.05, "sky": null, "lights_on": [], "outdoor": true, "sun_from": [-8.4, 7.1, -4.9]},
+    "gold_side": {"sun": ["#ffc985", 1.1], "fill": [null, 1.0], "amb": 1.0, "sky": ["#f8d9b4", "#86b6e2"], "lights_on": [], "outdoor": true, "sun_from": [-10.62, 5.26, -1.87]},
+    "day_side": {"sun": ["#fff0d6", 1.0], "fill": [null, 1.0], "amb": 1.05, "sky": null, "lights_on": [], "outdoor": true, "sun_from": [-9.31, 7.39, -1.64]}
+  },
+  "by_shot": {},
+  "ranges": []
+}

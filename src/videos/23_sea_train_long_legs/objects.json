@@ -1,0 +1,12 @@
+{
+  "objects": [
+    {"name": "cafe_table23", "named": "the cafe table on the promenade where they make the bets", "source": "made"},
+    {"name": "teacup23", "named": "the teacups that hop on the table on \"bets\"", "source": "made"},
+    {"name": "bench21", "named": "the promenade benches", "source": "library"},
+    {"name": "stall21", "named": "the promenade stalls", "source": "library"},
+    {"name": "crate21", "named": "the fishermen's crates on the beach", "source": "library"},
+    {"name": "tar_barrel", "named": "the tar barrels by the boats", "source": "library"},
+    {"name": "rope_coil", "named": "the rope coils on the shingle", "source": "library"},
+    {"name": "bucket", "named": "the fishermen's buckets on the shingle", "source": "library"}
+  ]
+}

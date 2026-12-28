@@ -1,0 +1,229 @@
+{
+  "rows": [
+    {
+      "beat": "hook",
+      "gag": "Frame 0, close aerial right over him: the red cap hauls a big black cannon on a handcart across the market square, a gouge behind, people stepping aside",
+      "on": "drags",
+      "camera": "close oblique aerial over the cart (V19), hero 12-15% of the width; rides down with him to the quay, no cut",
+      "effects": "dust puffs off the wheels",
+      "sfx": "mech_move"
+    },
+    {
+      "beat": "hook",
+      "gag": "He heaves it nose-first into a hole in the setts; it drops in and stands breech up; he pats it after 'down'",
+      "on": "buries",
+      "camera": "lands on the approved quay frame (Fable), push in 2x on 'down' (V1)",
+      "effects": "dust burst, setts jump, impact rings",
+      "sfx": "deep_hit"
+    },
+    {
+      "beat": "laugh",
+      "gag": "The captain and his sailors at the bow rail double over laughing, pointing down at him",
+      "on": "howl",
+      "camera": "whip up to the bow rail with motion blur, the port behind (V1, V2)",
+      "effects": "laugh lines",
+      "sfx": "crowd_laugh"
+    },
+    {
+      "beat": "laugh",
+      "gag": "A worm pokes up from the cobbles at the cannon's foot, looks up the iron, ducks back down",
+      "on": "worm",
+      "camera": "whip down to a ground-level close-up",
+      "effects": "tiny dirt pop",
+      "sfx": "gear_tap"
+    },
+    {
+      "beat": "again",
+      "gag": "He rolls a second gun off a heap of old cannons and it drops into its hole, beside the roped wooden posts the ships use",
+      "on": "another",
+      "camera": "one truck along the quay edge starts here",
+      "effects": "dust burst",
+      "sfx": "deep_hit"
+    },
+    {
+      "beat": "again",
+      "gag": "Four more pop up in a row, nose down, one on each beat, as the truck runs on",
+      "on": "four",
+      "camera": "the same truck, pulling out 2x (V1)",
+      "effects": "a dust puff per cannon",
+      "sfx": "deep_hit"
+    },
+    {
+      "beat": "mock",
+      "gag": "People pour out of the shops and the square onto the quay, pointing and laughing at the row of guns",
+      "on": "port",
+      "camera": "crane up and pull back 2x: the town and the port behind (V2)",
+      "effects": "none: the crowd is the effect",
+      "sfx": "crowd_laugh"
+    },
+    {
+      "beat": "mock",
+      "gag": "The baker salutes the cannons with a long loaf like a sword",
+      "on": "Genius!",
+      "camera": "push in to the baker, medium close-up",
+      "effects": "mock sparkle on the loaf",
+      "sfx": "gear_tap"
+    },
+    {
+      "beat": "worse",
+      "gag": "Sunrise: he polishes a breech with a rag until it gleams",
+      "on": "polishes",
+      "camera": "medium close-up, low sun from the side (V12)",
+      "effects": "shine glint on the iron",
+      "sfx": "cloth_slide"
+    },
+    {
+      "beat": "worse",
+      "gag": "The captain flings an apple core; we ride with it over the water, past the roped wooden posts, and it bonks his cap",
+      "on": "apple",
+      "camera": "ride with the apple core, motion blur (V3)",
+      "effects": "speed trail, bonk star on the cap",
+      "sfx": "gear_tap"
+    },
+    {
+      "beat": "storm",
+      "gag": "The lighthouse keeper raises his binoculars; through them: a black wall of cloud racing in",
+      "on": "storm",
+      "camera": "push in to the keeper (V4), then his binocular view (round mask)",
+      "effects": "lightning flash, rain, the lamp glowing",
+      "sfx": "thunder_crack"
+    },
+    {
+      "beat": "storm",
+      "gag": "A wave lifts the tall ship and slams it into the quay wall; its ropes on the wooden posts strain",
+      "on": "slam",
+      "camera": "low angle at the wall, one kick on the hit",
+      "effects": "spray burst, lanterns swing, ropes creak taut",
+      "sfx": "wave_crash"
+    },
+    {
+      "beat": "fake",
+      "gag": "A wooden post rips out of the ground on its rope, setts flying",
+      "on": "Crack!",
+      "camera": "close-up on the post",
+      "effects": "splinters and flying setts",
+      "sfx": "branch_break"
+    },
+    {
+      "beat": "fake",
+      "gag": "The ships drift off the quay into the dark, sailors flapping their arms on deck",
+      "on": "drift",
+      "camera": "pull out 2x to a wide of the harbour in the storm",
+      "effects": "rain, whitecaps",
+      "sfx": "wind_swoosh"
+    },
+    {
+      "beat": "hold",
+      "gag": "A young sailor flings a rope loop from the drifting ship; it spins through the rain toward the quay",
+      "on": "throws",
+      "camera": "ride with the loop across the gap, ending top-down on the cannon (no cut)",
+      "effects": "rope trail",
+      "sfx": "air_woosh"
+    },
+    {
+      "beat": "hold",
+      "gag": "The loop drops neatly over the upside-down cannon's breech",
+      "on": "over",
+      "camera": "the ride's end, top-down",
+      "effects": "impact rings",
+      "sfx": "metal_impact"
+    },
+    {
+      "beat": "hold",
+      "gag": "The rope snaps tight across the gap, a puff off the iron",
+      "on": "snaps",
+      "camera": "tilt up along the taut rope to the ship",
+      "effects": "tension lines, rope-burn puff",
+      "sfx": "whip_crack"
+    },
+    {
+      "beat": "hold",
+      "gag": "The ship jerks to a stop and everyone on deck falls over in a heap",
+      "on": "dead",
+      "camera": "one kick on the jerk",
+      "effects": "spray off the bow",
+      "sfx": "deep_hit"
+    },
+    {
+      "beat": "turn",
+      "gag": "The sun breaks through; the crowd on the quay cheers (V5)",
+      "on": "see",
+      "camera": "wide, warm light sweeps the quay",
+      "effects": "sun rays, the rain stops",
+      "sfx": "crowd_cheer"
+    },
+    {
+      "beat": "turn",
+      "gag": "The quay slices open: the cannon sits deep in packed earth",
+      "on": "half-buried",
+      "camera": "side cutaway through the quay",
+      "effects": "the section opens",
+      "sfx": "cloth_slide"
+    },
+    {
+      "beat": "turn",
+      "gag": "The rope pulls hard; the cannon does not move an inch",
+      "on": "rock",
+      "camera": "hold on the cutaway, push in 2x",
+      "effects": "a heavy weight icon over the cannon",
+      "sfx": "deep_hit"
+    },
+    {
+      "beat": "karma",
+      "gag": "Golden morning: the captains who laughed queue with their ropes at his cannons; the captain from the rail, red-faced",
+      "on": "laughed",
+      "camera": "one truck along the row of cannons starts here",
+      "effects": "warm low sun",
+      "sfx": "steps_snow"
+    },
+    {
+      "beat": "karma",
+      "gag": "The truck ends on the captain tying up while the hero leans on the cannon, smug, an apple in hand",
+      "on": "tying",
+      "camera": "the same truck ends in a two-shot, hero in front",
+      "effects": "none",
+      "sfx": "cloth_slide"
+    },
+    {
+      "beat": "twist",
+      "gag": "The heap of old guns is empty; the dockmaster shrugs at the bare ground",
+      "on": "out",
+      "camera": "medium shot on the empty heap",
+      "effects": "dust where the heap was",
+      "sfx": "paper_drop"
+    },
+    {
+      "beat": "twist",
+      "gag": "In a foundry, molten iron pours into a cannon-shaped mould",
+      "on": "cast",
+      "camera": "close on the pour",
+      "effects": "glow, sparks",
+      "sfx": "fire_burning"
+    },
+    {
+      "beat": "twist",
+      "gag": "New cast posts stand on the quay, glowing hot and steaming, shaped just like his cannons",
+      "on": "shaped",
+      "camera": "slow push along the new posts",
+      "effects": "glow, steam",
+      "sfx": "fire_burning"
+    },
+    {
+      "beat": "loop",
+      "gag": "Match cut: the same post on a modern dock, a bicycle leaning on it, people with phones",
+      "on": "today",
+      "camera": "match cut from the new posts, slow push (V1)",
+      "effects": "none",
+      "sfx": "air_woosh"
+    },
+    {
+      "beat": "loop",
+      "gag": "The camera tilts down to the post at our feet and ends top-down on it: the loop back to frame 0's aerial",
+      "on": "down",
+      "n": 1,
+      "camera": "tilt down on the first 'down', hold top-down to the end",
+      "effects": "none",
+      "sfx": "deep_woosh"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[hook] [excited, talking fast] He put his brand-new train on legs as tall as a house, and drove it straight into the sea.
+[stake] Only one ride can sell tickets on this beach, and two men want the ticket booth. So the town sets a race: first to the next bay keeps it.
+[rival] [mocking] The other man is an old sea captain with the fastest steamer on the coast. He takes one look at the boy's train on legs and nearly drops his pipe. "Trains don't swim, boy!"
+[storm] [dramatic] The builder says nothing. Six days before the race, a storm knocks his train flat in the surf, and the captain hangs a sign on it: "Scrap iron for sale."
+[rebuild] He just bolts on longer legs.
+[race] [building tension] Then comes race day. The steamer thunders off, and the train wades after it, slow as a cow. Mile one: the water is ten feet deep. Mile two: five feet. Mile three: two.
+[stick] The tide is going out. The water is too low now, and the steamer sticks in the sand.
+[turn] [amazed] A boat needs deep water to float. A train only needs ground to stand on.
+[payoff] [cheerful] The captain sees his mistake. As the train strolls past on dripping legs, he begs: "Throw me a rope!" The builder throws him his sign back. "Sorry. Trains don't swim."
+[karma] But this is England, and the law says anything that carries people through the sea is a ship, and every ship needs a licensed sea captain. So the builder hires the old captain. And for the rest of his days, the fastest captain on the coast drives a train. Slow as a cow.

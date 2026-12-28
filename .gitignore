@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# installed or generated
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+out/
+reviews/
+.research/
+.remotion/
+.DS_Store
+*.blend1
+*.log
+
+# your own working files: big, and often under licences that do not allow sharing
+models_src/
+sets/*/data/
+*.blend
+music/*
+!music/README.md
+sfx/*
+!sfx/README.md

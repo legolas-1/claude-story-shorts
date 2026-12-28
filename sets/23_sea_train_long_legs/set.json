@@ -1,0 +1,50 @@
+{
+  "video": "23_sea_train_long_legs",
+  "blend": "23_sea_train_long_legs.blend",
+  "look": "bright_day",
+  "look_over": {},
+  "look_sz": {
+    "amb_sat": 0.8,
+    "amb_val": 0.6,
+    "halo": [0.02, 0.08, 0.3, 50.0],
+    "glow": "#f2dcc0",
+    "below": "#e6dcc8"
+  },
+  "place_key": "place",
+  "snow": false,
+  "haze": true,
+  "people_shadows": true,
+  "quality": true,
+  "ink": {
+    "groups": [],
+    "occlude": [],
+    "no_line_parts": []
+  },
+  "heroes": ["train"],
+  "plain_ok": [],
+  "metal_exempt": [],
+  "composite": {
+    "bloom": 0.4,
+    "bloom_from": 249,
+    "vignette": 0.16,
+    "sat": 1.12,
+    "contrast": 1.04
+  },
+  "page_sz": "sz=1&cam=take",
+  "composite_sz": {
+    "black": 0,
+    "sat": 1.0,
+    "contrast_pivot": 128,
+    "contrast_toe": [12, 60],
+    "bloom": 0.25,
+    "bloom_from": 253,
+    "bloom_radii": [13.0],
+    "bloom_at": "all",
+    "vignette": 0.34,
+    "vignette_from": 0.5,
+    "lift": 0,
+    "people_lift": 5,
+    "sharpen": [1.0, 85, 0],
+    "sharpen_keep": [12, 48]
+  }
+}

@@ -1,0 +1,3562 @@
+{
+ "about": "Blender-made objects for the three.js engine (kit-docs 30). Reuse before you build.",
+ "objects": [
+  {
+   "name": "barge",
+   "file": "models/blender/barge.glb",
+   "tags": [
+    "background",
+    "boat",
+    "river",
+    "barge"
+   ],
+   "triangles": 2816,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "cargo_sacking",
+     "lib_barge_roof",
+     "lib_bargedeck",
+     "lib_cabin",
+     "lib_door_green",
+     "lib_hull",
+     "lib_rail",
+     "lib_sail",
+     "pole_wood"
+    ]
+   },
+   "bytes": 261832,
+   "nodes": [
+    "barge"
+   ],
+   "size_m": [
+    8.385,
+    5.88,
+    3.871
+   ],
+   "made_by": "tools/blender/lib_objects.py:barge",
+   "frame": "a 7 m Danube barge along +x (bow), waterline at y 0, deck at 0.5 (people stand there), cabin aft"
+  },
+  {
+   "name": "bench21",
+   "file": "models/blender/bench21.glb",
+   "tags": [
+    "prop",
+    "bench",
+    "street",
+    "town",
+    "v21"
+   ],
+   "triangles": 318,
+   "texture": {
+    "size": 512,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "bench21_iron",
+     "bench21_wood"
+    ]
+   },
+   "bytes": 45812,
+   "nodes": [
+    "bench21"
+   ],
+   "size_m": [
+    1.8,
+    0.928,
+    0.587
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:bench21",
+   "frame": "wooden slat bench 1.8 m long with dark green iron ends and arms: seat y 0.47, back to y 0.95, sitting side facing +z; origin on the ground at its centre"
+  },
+  {
+   "name": "bookcase",
+   "file": "models/blender/bookcase.glb",
+   "tags": [
+    "set",
+    "court",
+    "bookcase",
+    "furniture"
+   ],
+   "triangles": 3760,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "book_spines",
+     "court_wood"
+    ]
+   },
+   "bytes": 384896,
+   "nodes": [
+    "bookcase"
+   ],
+   "size_m": [
+    1.56,
+    2.5,
+    0.46
+   ],
+   "made_by": "tools/blender/lib_objects.py:bookcase",
+   "frame": "1.4 x 2.5 x 0.4 bookcase with 4 rows of books, origin on the floor at its centre, faces +z"
+  },
+  {
+   "name": "bridge_bay",
+   "file": "models/blender/bridge_bay.glb",
+   "tags": [
+    "set",
+    "bridge",
+    "deck",
+    "wood"
+   ],
+   "triangles": 2392,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "lib_beam",
+     "lib_pile",
+     "lib_plank"
+    ]
+   },
+   "bytes": 602624,
+   "nodes": [
+    "bridge_bay"
+   ],
+   "size_m": [
+    4.6,
+    4.645,
+    8.0
+   ],
+   "made_by": "tools/blender/lib_objects.py:bridge_bay",
+   "frame": "one 8 m bay, deck along z from +4 to -4 (centred), w 4.0, deck top at y 0, water at y -2.6; tile it every 8 m"
+  },
+  {
+   "name": "bucket",
+   "file": "models/blender/bucket.glb",
+   "tags": [
+    "prop",
+    "bucket",
+    "artillery"
+   ],
+   "triangles": 920,
+   "texture": {
+    "size": 512,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "bucket_water",
+     "bucket_wood",
+     "hemp_rope",
+     "iron_black"
+    ]
+   },
+   "bytes": 68784,
+   "nodes": [
+    "bucket"
+   ],
+   "size_m": [
+    0.356,
+    0.438,
+    0.356
+   ],
+   "made_by": "tools/blender/lib_objects.py:bucket",
+   "frame": "sponge bucket r 0.17 h 0.32 with water and a rope handle, origin on the ground"
+  },
+  {
+   "name": "cafe_table23",
+   "file": "models/blender/cafe_table23.glb",
+   "tags": [
+    "prop",
+    "table",
+    "cafe",
+    "seaside",
+    "v23"
+   ],
+   "triangles": 1720,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": true,
+    "materials": [
+     "iron_cafe_green",
+     "stone_marble_top"
+    ]
+   },
+   "bytes": 152032,
+   "nodes": [
+    "cafe_table23"
+   ],
+   "size_m": [
+    0.73,
+    0.74,
+    0.72
+   ],
+   "made_by": "tools/blender/lib_seaside23.py:cafe_table23",
+   "frame": "round bistro table, marble top r 0.36 with its top at y 0.74, dark green cast-iron column on three scrolled feet (r 0.34); origin on the ground at its centre"
+  },
+  {
+   "name": "canal21_a",
+   "file": "models/blender/canal21_a.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 1572,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "brick21_a9452f",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_2f5a3c",
+     "roof_slate21",
+     "stone21"
+    ]
+   },
+   "bytes": 636036,
+   "nodes": [
+    "canal21_a"
+   ],
+   "size_m": [
+    6.149,
+    13.675,
+    11.4
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_a",
+   "frame": "canal house, brick red step gable, 6 m wide (x -3..3), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 13.6; slate roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "canal21_b",
+   "file": "models/blender/canal21_b.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 2236,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_b23a2e",
+     "plaster21t_2f4560",
+     "roof_tile21",
+     "stone21"
+    ]
+   },
+   "bytes": 458940,
+   "nodes": [
+    "canal21_b"
+   ],
+   "size_m": [
+    5.721,
+    14.013,
+    11.4
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_b",
+   "frame": "canal house, dark blue bell gable, 5.5 m wide (x -2.75..2.75), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 13.9; tile roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "canal21_c",
+   "file": "models/blender/canal21_c.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 3248,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_1f3550",
+     "plaster21t_e6d6b4",
+     "roof_tile21",
+     "stone21"
+    ]
+   },
+   "bytes": 659844,
+   "nodes": [
+    "canal21_c"
+   ],
+   "size_m": [
+    6.734,
+    17.88,
+    11.4
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_c",
+   "frame": "canal house, cream neck gable, 6.5 m wide (x -3.25..3.25), body 10 m deep (z 0..-10), 4 floors plus the gable windows, eaves y 11.8, top y 17.8; tile roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "canal21_d",
+   "file": "models/blender/canal21_d.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 1056,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "brick21_7b4e33",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_efe6d2",
+     "roof_tile21",
+     "stone21"
+    ]
+   },
+   "bytes": 560124,
+   "nodes": [
+    "canal21_d"
+   ],
+   "size_m": [
+    5.184,
+    13.358,
+    11.4
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_d",
+   "frame": "canal house, brown brick spout gable, 5 m wide (x -2.5..2.5), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 13.2; tile roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "canal21_e",
+   "file": "models/blender/canal21_e.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 1708,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_1d1f24",
+     "plaster21t_ece7dc",
+     "roof_slate21",
+     "stone21"
+    ]
+   },
+   "bytes": 521476,
+   "nodes": [
+    "canal21_e"
+   ],
+   "size_m": [
+    7.24,
+    15.64,
+    11.304
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_e",
+   "frame": "canal house, white cornice front, 7 m wide (x -3.5..3.5), body 10 m deep (z 0..-10), 4 floors and a dormer, eaves y 11.8, top y 15.0; slate roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "canal21_f",
+   "file": "models/blender/canal21_f.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 1752,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "brick21_d27a3a",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_2f5a3c",
+     "roof_slate21",
+     "stone21"
+    ]
+   },
+   "bytes": 607880,
+   "nodes": [
+    "canal21_f"
+   ],
+   "size_m": [
+    6.149,
+    16.475,
+    11.4
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_f",
+   "frame": "canal house, orange brick step gable, 6 m wide (x -3..3), body 10 m deep (z 0..-10), 4 floors plus the gable windows, eaves y 11.8, top y 16.4; slate roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "canal21_g",
+   "file": "models/blender/canal21_g.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 2272,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_b23a2e",
+     "plaster21t_2c2c31",
+     "roof_tile21",
+     "stone21"
+    ]
+   },
+   "bytes": 502212,
+   "nodes": [
+    "canal21_g"
+   ],
+   "size_m": [
+    5.721,
+    14.013,
+    11.4
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_g",
+   "frame": "canal house, near-black bell gable, 5.5 m wide (x -2.75..2.75), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 13.9; tile roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "canal21_h",
+   "file": "models/blender/canal21_h.glb",
+   "tags": [
+    "set",
+    "house",
+    "canal",
+    "town",
+    "facade",
+    "v21"
+   ],
+   "triangles": 3032,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "beam21",
+     "brick21_8d2f27",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_efe6d2",
+     "roof_slate21",
+     "stone21"
+    ]
+   },
+   "bytes": 766552,
+   "nodes": [
+    "canal21_h"
+   ],
+   "size_m": [
+    6.228,
+    14.926,
+    11.4
+   ],
+   "made_by": "tools/blender/lib_town21.py:canal21_h",
+   "frame": "canal house, oxblood brick neck gable, 6 m wide (x -3..3), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 14.8; slate roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front)"
+  },
+  {
+   "name": "cannon",
+   "file": "models/blender/cannon.glb",
+   "tags": [
+    "prop",
+    "gun",
+    "cannon",
+    "artillery"
+   ],
+   "triangles": 9972,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "gun_bore",
+     "gun_bronze",
+     "gun_wheel_wood",
+     "gun_wood",
+     "iron_black"
+    ]
+   },
+   "bytes": 1037196,
+   "nodes": [
+    "carriage",
+    "barrel",
+    "wheel_L",
+    "wheel_R"
+   ],
+   "size_m": [
+    2.373,
+    1.97,
+    2.62
+   ],
+   "made_by": "tools/blender/lib_objects.py:cannon",
+   "frame": "field gun, muzzle along +x, origin on the ground under the axle; wheels 1.12 m; nodes carriage, barrel (pivot on the trunnions: elevate about z), wheel_L/R (pivot on the hub)"
+  },
+  {
+   "name": "cannon21_old",
+   "file": "models/blender/cannon21_old.glb",
+   "tags": [
+    "prop",
+    "cannon",
+    "iron",
+    "bollard",
+    "v21",
+    "hero"
+   ],
+   "triangles": 6432,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "bore21",
+     "iron21_old"
+    ]
+   },
+   "bytes": 513664,
+   "nodes": [
+    "cannon21_old"
+   ],
+   "size_m": [
+    0.75,
+    2.6,
+    0.525
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:cannon21_old",
+   "frame": "cast-iron naval gun barrel, no carriage, 2.60 m; axis along y, BREECH UP: cascabel knob top at y 1.15, muzzle face at y -1.45; origin = the cobble line when buried nose-down (1.15 m below the knob top), so y > 0 is the bollard (first reinforce, second reinforce ring, base ring r 0.262, breech, knob) and the rest is buried; trunnions along x centred at y -0.12 (just buried), vent on the +z side at y 0.72; bore r 0.074, 0.42 deep; sparse rust at the muzzle and the ground line"
+  },
+  {
+   "name": "cannon21_pitted",
+   "file": "models/blender/cannon21_pitted.glb",
+   "tags": [
+    "prop",
+    "cannon",
+    "iron",
+    "bollard",
+    "v21",
+    "pitted"
+   ],
+   "triangles": 6432,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "bore21",
+     "iron21_pitted"
+    ]
+   },
+   "bytes": 608192,
+   "nodes": [
+    "cannon21_pitted"
+   ],
+   "size_m": [
+    0.75,
+    2.6,
+    0.525
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:cannon21_pitted",
+   "frame": "cast-iron naval gun barrel, no carriage, 2.60 m; axis along y, BREECH UP: cascabel knob top at y 1.15, muzzle face at y -1.45; origin = the cobble line when buried nose-down (1.15 m below the knob top), so y > 0 is the bollard (first reinforce, second reinforce ring, base ring r 0.262, breech, knob) and the rest is buried; trunnions along x centred at y -0.12 (just buried), vent on the +z side at y 0.72; bore r 0.074, 0.42 deep; deeply pitted, rust patches all over, heavy at the muzzle and ground line"
+  },
+  {
+   "name": "cannon21_post",
+   "file": "models/blender/cannon21_post.glb",
+   "tags": [
+    "prop",
+    "bollard",
+    "iron",
+    "post",
+    "v21"
+   ],
+   "triangles": 4320,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "iron21_post"
+    ]
+   },
+   "bytes": 194692,
+   "nodes": [
+    "cannon21_post"
+   ],
+   "size_m": [
+    0.584,
+    1.3,
+    0.584
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:cannon21_post",
+   "frame": "new cast-iron cannon bollard 1.30 m: flange r 0.29 on the ground, column r 0.23, ring, base ring r 0.262 at y 0.72-0.78, dome, collar and a ball r 0.16 on top (centre y 1.14); origin on the ground at its base centre, axis y; clean iron, a little glossier than the old guns"
+  },
+  {
+   "name": "carriage21",
+   "file": "models/blender/carriage21.glb",
+   "tags": [
+    "prop",
+    "vehicle",
+    "carriage",
+    "horse",
+    "town",
+    "v21"
+   ],
+   "triangles": 2500,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "carriage21_roof",
+     "glass21_town",
+     "iron21_town",
+     "lamp21_glass",
+     "paint21_1f5a3e",
+     "paint21_b23a2e",
+     "paint21_d9a62e"
+    ]
+   },
+   "bytes": 282608,
+   "nodes": [
+    "carriage21"
+   ],
+   "size_m": [
+    5.248,
+    2.0,
+    1.76
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:carriage21",
+   "frame": "small horse-drawn carriage (no horse): deep green cab (x -1.05..0.45, y 0.78-1.85), black rounded roof to y 2.0, red trim, glass windows, driver's box with red cushion at the front, mustard-yellow spoked wheels (rear r 0.62 at x -0.85, front r 0.45 at x 0.95, track 1.56), red shafts toward +x to x 3.75 at y ~0.95; origin on the ground between the axles, width along z"
+  },
+  {
+   "name": "cast_auclerk",
+   "file": "models/blender/cast_auclerk.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "auclerk",
+    "robe"
+   ],
+   "triangles": 11956,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_breeches_#34466a",
+     "c2_btn_#cfc8b8",
+     "c2_coat_#34466a",
+     "c2_facing_#34466a",
+     "c2_lining_#293854",
+     "c2_mitten",
+     "c2_shoe",
+     "c2_stocking_#ece8df"
+    ]
+   },
+   "bytes": 452972,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.776,
+    0.812,
+    0.338
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "auclerk: robe coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (stocking), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_augeneral",
+   "file": "models/blender/cast_augeneral.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "augeneral",
+    "skirt"
+   ],
+   "triangles": 13116,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_bootcuff",
+     "c2_breeches_#86252a",
+     "c2_btn_#a8894e",
+     "c2_coat_#eeebe2",
+     "c2_facing_#86252a",
+     "c2_gilt",
+     "c2_leather",
+     "c2_lining_#bebcb4",
+     "c2_mitten",
+     "c2_plastron_#86252a",
+     "c2_sash_#c3a24c",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 543908,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.809,
+    0.812,
+    0.369
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "augeneral: skirt coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (boot), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_auguard",
+   "file": "models/blender/cast_auguard.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "auguard",
+    "skirt"
+   ],
+   "triangles": 12140,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_belt_#e9e5da",
+     "c2_breeches_#34507a",
+     "c2_btn_#c3a24c",
+     "c2_coat_#eeebe2",
+     "c2_facing_#201c1d",
+     "c2_lining_#bebcb4",
+     "c2_mitten",
+     "c2_plastron_#201c1d",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 503320,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.789,
+    0.812,
+    0.343
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "auguard: skirt coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (trouser), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_auguard2",
+   "file": "models/blender/cast_auguard2.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "auguard2",
+    "skirt"
+   ],
+   "triangles": 12524,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_belt_#cbb98f",
+     "c2_breeches_#34507a",
+     "c2_btn_#c3a24c",
+     "c2_coat_#eeebe2",
+     "c2_facing_#201c1d",
+     "c2_lining_#bebcb4",
+     "c2_mitten",
+     "c2_plastron_#201c1d",
+     "c2_sash_#c3a24c",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 514832,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.829,
+    0.813,
+    0.396
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "auguard2: skirt coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (trouser), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_autorch",
+   "file": "models/blender/cast_autorch.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "autorch",
+    "skirt"
+   ],
+   "triangles": 12092,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_belt_#cbb98f",
+     "c2_breeches_#34507a",
+     "c2_btn_#c3a24c",
+     "c2_coat_#eeebe2",
+     "c2_facing_#201c1d",
+     "c2_lining_#bebcb4",
+     "c2_mitten",
+     "c2_plastron_#201c1d",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 495548,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.789,
+    0.812,
+    0.343
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "autorch: skirt coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (trouser), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_grenadier",
+   "file": "models/blender/cast_grenadier.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "grenadier",
+    "tails"
+   ],
+   "triangles": 13676,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_belt_#f1eee6",
+     "c2_breeches_#efebe2",
+     "c2_btn_pewter",
+     "c2_coat_#1d2b58",
+     "c2_epaulet_#86252a",
+     "c2_facing_#86252a",
+     "c2_gaiter_#1e1a1c",
+     "c2_lining_#172246",
+     "c2_mitten",
+     "c2_pewter",
+     "c2_plastron_#efebe2",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 551300,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.78,
+    0.814,
+    0.293
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "grenadier: tails coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (gaiter), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_grenadier2",
+   "file": "models/blender/cast_grenadier2.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "grenadier2",
+    "tails"
+   ],
+   "triangles": 13676,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_belt_#f1eee6",
+     "c2_breeches_#efebe2",
+     "c2_btn_pewter",
+     "c2_coat_#1d2b58",
+     "c2_epaulet_#86252a",
+     "c2_facing_#86252a",
+     "c2_gaiter_#1e1a1c",
+     "c2_lining_#172246",
+     "c2_mitten",
+     "c2_pewter",
+     "c2_plastron_#efebe2",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 542932,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.796,
+    0.814,
+    0.312
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "grenadier2: tails coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (gaiter), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_gunner",
+   "file": "models/blender/cast_gunner.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "gunner",
+    "short"
+   ],
+   "triangles": 12380,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_belt_#e6e1d4",
+     "c2_breeches_#d6cab0",
+     "c2_btn_#c3a24c",
+     "c2_coat_#4a4038",
+     "c2_facing_#86252a",
+     "c2_gaiter_#1e1a1c",
+     "c2_lining_#3b332c",
+     "c2_mitten",
+     "c2_pewter",
+     "c2_plastron_#86252a",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 484716,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.723,
+    0.779,
+    0.278
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "gunner: short coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (gaiter), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_gunner2",
+   "file": "models/blender/cast_gunner2.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "gunner2",
+    "short"
+   ],
+   "triangles": 12284,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_breeches_#d6cab0",
+     "c2_btn_#c3a24c",
+     "c2_coat_#4a4038",
+     "c2_facing_#86252a",
+     "c2_gaiter_#1e1a1c",
+     "c2_lining_#3b332c",
+     "c2_mitten",
+     "c2_pewter",
+     "c2_plastron_#86252a",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 474812,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.742,
+    0.779,
+    0.304
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "gunner2: short coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (gaiter), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_judge",
+   "file": "models/blender/cast_judge.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "judge",
+    "robe"
+   ],
+   "triangles": 12532,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_breeches_#2d4a3b",
+     "c2_btn_#a8894e",
+     "c2_coat_#2d4a3b",
+     "c2_facing_#86252a",
+     "c2_gilt",
+     "c2_lining_#243b2f",
+     "c2_mitten",
+     "c2_shoe",
+     "c2_stocking_#ece8df"
+    ]
+   },
+   "bytes": 475740,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.776,
+    0.812,
+    0.338
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "judge: robe coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (stocking), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_judge2",
+   "file": "models/blender/cast_judge2.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "judge2",
+    "robe"
+   ],
+   "triangles": 12388,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_breeches_#3a3a44",
+     "c2_btn_#a8894e",
+     "c2_coat_#3a3a44",
+     "c2_facing_#201c1d",
+     "c2_lining_#2e2e36",
+     "c2_mitten",
+     "c2_sash_#c3a24c",
+     "c2_shoe",
+     "c2_stocking_#ece8df"
+    ]
+   },
+   "bytes": 475224,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.8,
+    0.812,
+    0.372
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "judge2: robe coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (stocking), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_lannes",
+   "file": "models/blender/cast_lannes.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "lannes",
+    "tails"
+   ],
+   "triangles": 13820,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_bootcuff",
+     "c2_breeches_#efebe2",
+     "c2_btn_#a8894e",
+     "c2_coat_#1d2b58",
+     "c2_facing_#a8894e",
+     "c2_gilt",
+     "c2_leather",
+     "c2_lining_#172246",
+     "c2_mitten",
+     "c2_plastron_#a8894e",
+     "c2_sash_#c2306f",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 544048,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.78,
+    0.814,
+    0.293
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "lannes: tails coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (boot), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "cast_murat",
+   "file": "models/blender/cast_murat.glb",
+   "tags": [
+    "cast",
+    "body",
+    "limbs",
+    "hands",
+    "murat",
+    "tails"
+   ],
+   "triangles": 12804,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "c2_bootcuff",
+     "c2_breeches_#c2306f",
+     "c2_btn_#a8894e",
+     "c2_coat_#1f2f62",
+     "c2_facing_#a8894e",
+     "c2_gilt",
+     "c2_leather",
+     "c2_lining_#18254e",
+     "c2_mitten",
+     "c2_plastron_#a8894e",
+     "c2_shoe"
+    ]
+   },
+   "bytes": 495548,
+   "nodes": [
+    "body",
+    "upper",
+    "fore",
+    "thigh",
+    "shin",
+    "foot",
+    "hand_fist",
+    "hand_open",
+    "hand_point",
+    "hand_thumb"
+   ],
+   "size_m": [
+    7.78,
+    0.814,
+    0.298
+   ],
+   "made_by": "tools/blender/lib_cast.py:character",
+   "frame": "murat: tails coat (node body, origin at the hips, y up, front +z, 0.56 above to 0.245 below), sleeves upper/fore with cuff, thigh, shin (boot), foot, four mitten hands; the head is the engine's card"
+  },
+  {
+   "name": "chandelier",
+   "file": "models/blender/chandelier.glb",
+   "tags": [
+    "set",
+    "court",
+    "chandelier",
+    "brass",
+    "candles"
+   ],
+   "triangles": 4832,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "lib_brass",
+     "lib_candle_flame",
+     "lib_wax"
+    ]
+   },
+   "bytes": 407120,
+   "nodes": [
+    "chandelier"
+   ],
+   "size_m": [
+    1.67,
+    1.35,
+    1.67
+   ],
+   "made_by": "tools/blender/lib_objects.py:chandelier",
+   "frame": "hangs from its ceiling cup at the origin to a finial at y -1.35; 8 candles on r 0.78 (flames at y -0.81) and 6 on r 0.46 (flames at y -0.49); flames emissive"
+  },
+  {
+   "name": "clocktower21",
+   "file": "models/blender/clocktower21.glb",
+   "tags": [
+    "set",
+    "tower",
+    "clock",
+    "landmark",
+    "town",
+    "v21"
+   ],
+   "triangles": 2976,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "clock21_face",
+     "clock21_hands",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_4a3426",
+     "spire21_slate",
+     "tower21_ball",
+     "tower21_stone",
+     "tower21_trim"
+    ]
+   },
+   "bytes": 447144,
+   "nodes": [
+    "clocktower21"
+   ],
+   "size_m": [
+    5.8,
+    26.2,
+    5.8
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:clocktower21",
+   "frame": "stone clock tower, origin at the base centre, door toward +z: plinth 5.8 m square to y 0.8, shaft 5.0 m square to y 14.5, clock stage 4.8 m (corner pilasters) to y 18.6, cornice to y 19.05; white clock faces (r 1.25, dark rim, ticks, hands at 10:10) on all 4 sides centred at y 16.65, standing 0.1 m proud; dark blue-grey 8-sided slate spire y 19.0-25.4, gilt ball, iron rod and vane to y 26.2"
+  },
+  {
+   "name": "court_chair",
+   "file": "models/blender/court_chair.glb",
+   "tags": [
+    "set",
+    "court",
+    "chair",
+    "furniture"
+   ],
+   "triangles": 568,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "chair_leather",
+     "court_wood"
+    ]
+   },
+   "bytes": 107804,
+   "nodes": [
+    "court_chair"
+   ],
+   "size_m": [
+    0.56,
+    1.43,
+    0.5
+   ],
+   "made_by": "tools/blender/lib_objects.py:court_chair",
+   "frame": "high-backed judge chair, seat 0.55, back 1.43, origin on the floor at its centre, faces +z"
+  },
+  {
+   "name": "court_floor",
+   "file": "models/blender/court_floor.glb",
+   "tags": [
+    "set",
+    "court",
+    "floor",
+    "wood"
+   ],
+   "triangles": 32,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "lib_parquet"
+    ]
+   },
+   "bytes": 312092,
+   "nodes": [
+    "court_floor"
+   ],
+   "size_m": [
+    11.0,
+    0.0,
+    14.0
+   ],
+   "made_by": "tools/blender/lib_objects.py:court_floor",
+   "frame": "11 x 14 m parquet, top at y 0, from z -2 to z 12, x centred (CourtShell layout)"
+  },
+  {
+   "name": "court_table",
+   "file": "models/blender/court_table.glb",
+   "tags": [
+    "set",
+    "court",
+    "table",
+    "furniture"
+   ],
+   "triangles": 792,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "court_wood",
+     "lib_baize",
+     "lib_gilt"
+    ]
+   },
+   "bytes": 117840,
+   "nodes": [
+    "court_table"
+   ],
+   "size_m": [
+    3.085,
+    0.63,
+    0.923
+   ],
+   "made_by": "tools/blender/lib_objects.py:court_table",
+   "frame": "3.0 x 0.85 x 0.62 table, origin on the floor at its centre, cloth front toward +z"
+  },
+  {
+   "name": "court_walls",
+   "file": "models/blender/court_walls.glb",
+   "tags": [
+    "set",
+    "court",
+    "walls",
+    "curtains",
+    "plaster"
+   ],
+   "triangles": 7796,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "lib_ceiling",
+     "lib_cream",
+     "lib_gilt",
+     "lib_panel",
+     "lib_plaster",
+     "lib_stone",
+     "lib_velvet"
+    ]
+   },
+   "bytes": 737632,
+   "nodes": [
+    "court_walls"
+   ],
+   "size_m": [
+    9.4,
+    4.3,
+    10.6
+   ],
+   "made_by": "tools/blender/lib_objects.py:court_walls",
+   "frame": "CourtShell layout: back wall face at z 0, left wall face at x -4.5, window wall at x 4.6 with openings at z 1.4 / 3.9 / 6.4 (1.3 wide, 0.55 to 3.85 up), ceiling at 4.2; origin = room x centre on the floor at the back wall"
+  },
+  {
+   "name": "crate",
+   "file": "models/blender/crate.glb",
+   "tags": [
+    "prop",
+    "crate",
+    "artillery"
+   ],
+   "triangles": 1012,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "hemp_rope",
+     "iron_black",
+     "lib_crate"
+    ]
+   },
+   "bytes": 178712,
+   "nodes": [
+    "crate"
+   ],
+   "size_m": [
+    0.883,
+    0.47,
+    0.55
+   ],
+   "made_by": "tools/blender/lib_objects.py:crate",
+   "frame": "0.75 x 0.5 x 0.47 crate, origin on the ground at its centre"
+  },
+  {
+   "name": "crate21",
+   "file": "models/blender/crate21.glb",
+   "tags": [
+    "prop",
+    "crate",
+    "cargo",
+    "harbour",
+    "v21"
+   ],
+   "triangles": 1716,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "crate21_frame",
+     "crate21_planks"
+    ]
+   },
+   "bytes": 244092,
+   "nodes": [
+    "crate21"
+   ],
+   "size_m": [
+    0.852,
+    0.826,
+    0.852
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:crate21",
+   "frame": "wooden cargo crate 0.8 m (0.86 with its frame boards), light planks in a darker frame; origin on the ground at its centre"
+  },
+  {
+   "name": "derrick21",
+   "file": "models/blender/derrick21.glb",
+   "tags": [
+    "set",
+    "crane",
+    "derrick",
+    "harbour",
+    "far",
+    "v21"
+   ],
+   "triangles": 372,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "derrick21_wood",
+     "hemp_rope",
+     "iron21_hook"
+    ]
+   },
+   "bytes": 125976,
+   "nodes": [
+    "derrick21"
+   ],
+   "size_m": [
+    7.173,
+    8.08,
+    4.433
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:derrick21",
+   "frame": "wooden harbour derrick, origin at the base (crossed foot timbers 3 m), mast 8.0 m on y, jib from y 1.2 out to x 3.7 y 6.1 (toward +x), topping rope, two back stays to the ground at x -3.2, hoist rope down to an iron hook at y 2.65"
+  },
+  {
+   "name": "far_vienna",
+   "file": "models/blender/far_vienna.glb",
+   "tags": [
+    "background",
+    "town",
+    "vienna"
+   ],
+   "triangles": 13302,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": true,
+    "materials": [
+     "lib_chimney",
+     "lib_copper",
+     "lib_town2_church",
+     "lib_town2_cream",
+     "lib_town2_grey",
+     "lib_town2_ochre",
+     "lib_town2_rose",
+     "lib_town2_slate",
+     "lib_town2_tile",
+     "lib_town2_white",
+     "quay_stone"
+    ]
+   },
+   "bytes": 1835072,
+   "nodes": [
+    "far_vienna"
+   ],
+   "size_m": [
+    186.0,
+    35.81,
+    65.063
+   ],
+   "made_by": "tools/blender/lib_objects.py:far_vienna",
+   "frame": "180 m of waterfront: the quay wall at z +28.5 (top at y 0.4, foot in the water at -2.7), four rows of houses from z 0 back to -32, ground at y 0; meant 80-150 m away in thin haze"
+  },
+  {
+   "name": "fence",
+   "file": "models/blender/fence.glb",
+   "tags": [
+    "set",
+    "fence",
+    "bank"
+   ],
+   "triangles": 184,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "lib_fence"
+    ]
+   },
+   "bytes": 86392,
+   "nodes": [
+    "fence"
+   ],
+   "size_m": [
+    2.535,
+    1.052,
+    0.165
+   ],
+   "made_by": "tools/blender/lib_objects.py:fence",
+   "frame": "2.4 m fence panel along x, origin on the ground at its centre"
+  },
+  {
+   "name": "flowerbox21",
+   "file": "models/blender/flowerbox21.glb",
+   "tags": [
+    "prop",
+    "flowers",
+    "window",
+    "town",
+    "v21"
+   ],
+   "triangles": 1172,
+   "texture": {
+    "size": 512,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "flower21_pink",
+     "flower21_red",
+     "flower21_white",
+     "leaves21",
+     "paint21_2f5a3c",
+     "soil21"
+    ]
+   },
+   "bytes": 97112,
+   "nodes": [
+    "flowerbox21"
+   ],
+   "size_m": [
+    1.26,
+    0.479,
+    0.28
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:flowerbox21",
+   "frame": "window flower box 1.2 m (x -0.6..0.6): dark green painted box 0.26 deep, 0.24 high, green leaves and red, pink and white flowers to y ~0.45; origin at the BACK-bottom-centre (the wall plane), box reaching toward +z (0..0.28): set it on a sill against the facade"
+  },
+  {
+   "name": "fuse_cord",
+   "file": "models/blender/fuse_cord.glb",
+   "tags": [
+    "prop",
+    "fuse",
+    "charge"
+   ],
+   "triangles": 6808,
+   "texture": {
+    "size": 512,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "fuse_tar"
+    ]
+   },
+   "bytes": 407676,
+   "nodes": [
+    "fuse_cord"
+   ],
+   "size_m": [
+    1.008,
+    0.031,
+    0.031
+   ],
+   "made_by": "tools/blender/lib_objects.py:fuse_cord",
+   "frame": "1 m of tarred fuse cord along +x, centred; the engine maps its texture along any curve"
+  },
+  {
+   "name": "guardhouse",
+   "file": "models/blender/guardhouse.glb",
+   "tags": [
+    "set",
+    "building",
+    "bank",
+    "guardhouse"
+   ],
+   "triangles": 712,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "bench_wood",
+     "door_wood",
+     "plaster_pale",
+     "roof_tiles",
+     "shutter_paint",
+     "stone_grey",
+     "stone_trim",
+     "window_dark"
+    ]
+   },
+   "bytes": 353580,
+   "nodes": [
+    "guardhouse"
+   ],
+   "size_m": [
+    6.9,
+    6.0,
+    5.075
+   ],
+   "made_by": "tools/blender/lib_objects.py:guardhouse",
+   "frame": "6 x 4 m guardhouse, origin on the ground at its centre, door toward +z"
+  },
+  {
+   "name": "handcart",
+   "file": "models/blender/handcart.glb",
+   "tags": [
+    "prop",
+    "cart",
+    "bank"
+   ],
+   "triangles": 364,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "cart_wood"
+    ]
+   },
+   "bytes": 108896,
+   "nodes": [
+    "handcart"
+   ],
+   "size_m": [
+    1.988,
+    0.788,
+    0.9
+   ],
+   "made_by": "tools/blender/lib_objects.py:handcart",
+   "frame": "a two-wheeled handcart 1.2 x 0.7, shafts toward -x, origin on the ground"
+  },
+  {
+   "name": "handkerchief",
+   "file": "models/blender/handkerchief.glb",
+   "tags": [
+    "prop",
+    "hand",
+    "cloth",
+    "white"
+   ],
+   "triangles": 480,
+   "texture": {
+    "size": 512,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "linen_white"
+    ]
+   },
+   "bytes": 34816,
+   "nodes": [
+    "handkerchief"
+   ],
+   "size_m": [
+    0.358,
+    0.341,
+    0.113
+   ],
+   "made_by": "tools/blender/lib_objects.py:handkerchief",
+   "frame": "white linen handkerchief hanging from the grip (origin), 0.34 m, faces +z"
+  },
+  {
+   "name": "hat_bearskin",
+   "file": "models/blender/hat_bearskin.glb",
+   "tags": [
+    "hat",
+    "bearskin",
+    "grenadier"
+   ],
+   "triangles": 836,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "bearskin_fur",
+     "brass",
+     "plume_#8f2228_#a3282f",
+     "red_cord"
+    ]
+   },
+   "bytes": 231100,
+   "nodes": [
+    "hat_bearskin"
+   ],
+   "size_m": [
+    0.682,
+    0.821,
+    0.672
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "bearskin for a head of radius 0.31 (scale by r / 0.31); origin on the seat line 0.55 r above the head centre; front +z"
+  },
+  {
+   "name": "hat_bicorne_general",
+   "file": "models/blender/hat_bicorne_general.glb",
+   "tags": [
+    "hat",
+    "bicorne",
+    "augeneral"
+   ],
+   "triangles": 1712,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "gold_lace",
+     "hat_felt",
+     "plume_#4d7a4f_#3f6a42"
+    ]
+   },
+   "bytes": 141772,
+   "nodes": [
+    "hat_bicorne_general"
+   ],
+   "size_m": [
+    1.0,
+    0.407,
+    0.225
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "bicorne for a head of radius 0.31 (scale by r / 0.31); origin on the seat line 0.55 r above the head centre; front +z"
+  },
+  {
+   "name": "hat_bicorne_lannes",
+   "file": "models/blender/hat_bicorne_lannes.glb",
+   "tags": [
+    "hat",
+    "bicorne",
+    "lannes"
+   ],
+   "triangles": 1996,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "cockade",
+     "gold_lace",
+     "hat_felt",
+     "plume_#f4f0e6_#c2306f"
+    ]
+   },
+   "bytes": 167136,
+   "nodes": [
+    "hat_bicorne_lannes"
+   ],
+   "size_m": [
+    1.0,
+    0.515,
+    0.225
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "bicorne for a head of radius 0.31 (scale by r / 0.31); origin on the seat line 0.55 r above the head centre; front +z"
+  },
+  {
+   "name": "hat_bicorne_murat",
+   "file": "models/blender/hat_bicorne_murat.glb",
+   "tags": [
+    "hat",
+    "bicorne",
+    "murat"
+   ],
+   "triangles": 1996,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "cockade",
+     "gold_lace",
+     "hat_felt",
+     "plume_#f4f0e6_#c2306f"
+    ]
+   },
+   "bytes": 172152,
+   "nodes": [
+    "hat_bicorne_murat"
+   ],
+   "size_m": [
+    1.05,
+    0.66,
+    0.225
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "bicorne for a head of radius 0.31 (scale by r / 0.31); origin on the seat line 0.55 r above the head centre; front +z"
+  },
+  {
+   "name": "hat_felt",
+   "file": "models/blender/hat_felt.glb",
+   "tags": [
+    "hat",
+    "felt",
+    "gunner"
+   ],
+   "triangles": 208,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "hat_felt"
+    ]
+   },
+   "bytes": 35400,
+   "nodes": [
+    "hat_felt"
+   ],
+   "size_m": [
+    0.961,
+    0.29,
+    0.961
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "felt for a head of radius 0.31 (scale by r / 0.31); origin on the seat line 0.55 r above the head centre; front +z"
+  },
+  {
+   "name": "hat_helmet",
+   "file": "models/blender/hat_helmet.glb",
+   "tags": [
+    "hat",
+    "helmet",
+    "auguard"
+   ],
+   "triangles": 1484,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "brass",
+     "crest_black",
+     "crest_yellow",
+     "helmet_leather"
+    ]
+   },
+   "bytes": 90324,
+   "nodes": [
+    "hat_helmet"
+   ],
+   "size_m": [
+    0.655,
+    0.459,
+    0.698
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "helmet for a head of radius 0.31 (scale by r / 0.31); origin on the seat line 0.55 r above the head centre; front +z"
+  },
+  {
+   "name": "house21_a",
+   "file": "models/blender/house21_a.glb",
+   "tags": [
+    "set",
+    "house",
+    "harbour",
+    "facade",
+    "v21"
+   ],
+   "triangles": 5024,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "door21_a",
+     "frames21_a",
+     "plaster21_a",
+     "roof_tile21",
+     "shutters21_a",
+     "stone21",
+     "window_glass21"
+    ]
+   },
+   "bytes": 694284,
+   "nodes": [
+    "house21_a"
+   ],
+   "size_m": [
+    10.3,
+    13.245,
+    10.234
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:house21_a",
+   "frame": "harbour house front, 10 m wide (x -5..5), 9 m deep (z 0..-9), eaves at y 9.2, ridge along x at y 12.2, chimney top y 13.2; 3 floors, door at x -3.3; origin at the front-bottom-centre of the facade, facade facing +z (frames and the door step stand up to 0.7 m in front of it)"
+  },
+  {
+   "name": "house21_b",
+   "file": "models/blender/house21_b.glb",
+   "tags": [
+    "set",
+    "house",
+    "harbour",
+    "facade",
+    "v21"
+   ],
+   "triangles": 5024,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "door21_b",
+     "frames21_b",
+     "plaster21_b",
+     "roof_slate21",
+     "shutters21_b",
+     "stone21",
+     "window_glass21"
+    ]
+   },
+   "bytes": 663932,
+   "nodes": [
+    "house21_b"
+   ],
+   "size_m": [
+    10.3,
+    13.142,
+    10.23
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:house21_b",
+   "frame": "harbour house front, 10 m wide (x -5..5), 9 m deep (z 0..-9), eaves at y 9.6, ridge along x at y 12.0, chimney top y 13.1; 3 floors, door at x +3.3; origin at the front-bottom-centre of the facade, facade facing +z (frames and the door step stand up to 0.7 m in front of it)"
+  },
+  {
+   "name": "house21_c",
+   "file": "models/blender/house21_c.glb",
+   "tags": [
+    "set",
+    "house",
+    "harbour",
+    "facade",
+    "v21"
+   ],
+   "triangles": 6812,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "door21_c",
+     "frames21_c",
+     "plaster21_c",
+     "roof_slate21",
+     "shutters21_c",
+     "stone21",
+     "window_glass21"
+    ]
+   },
+   "bytes": 870056,
+   "nodes": [
+    "house21_c"
+   ],
+   "size_m": [
+    10.865,
+    14.202,
+    10.15
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:house21_c",
+   "frame": "harbour house front, 10 m wide (x -5..5), 9 m deep (z 0..-9), eaves at y 11.0, gable to the front at y 14.0, chimney top y 13.6; 4 floors, door at x +0.0; origin at the front-bottom-centre of the facade, facade facing +z (frames and the door step stand up to 0.7 m in front of it)"
+  },
+  {
+   "name": "house21_d",
+   "file": "models/blender/house21_d.glb",
+   "tags": [
+    "set",
+    "house",
+    "harbour",
+    "facade",
+    "v21"
+   ],
+   "triangles": 3396,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "door21_d",
+     "frames21_d",
+     "plaster21_d",
+     "roof_tile21",
+     "shutters21_d",
+     "stone21",
+     "window_glass21"
+    ]
+   },
+   "bytes": 529332,
+   "nodes": [
+    "house21_d"
+   ],
+   "size_m": [
+    10.3,
+    10.394,
+    10.232
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:house21_d",
+   "frame": "harbour house front, 10 m wide (x -5..5), 9 m deep (z 0..-9), eaves at y 6.6, ridge along x at y 9.3, chimney top y 10.4; 2 floors, door at x +0.0; origin at the front-bottom-centre of the facade, facade facing +z (frames and the door step stand up to 0.7 m in front of it)"
+  },
+  {
+   "name": "house21_e",
+   "file": "models/blender/house21_e.glb",
+   "tags": [
+    "set",
+    "house",
+    "harbour",
+    "facade",
+    "v21"
+   ],
+   "triangles": 5024,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "door21_e",
+     "frames21_e",
+     "plaster21_e",
+     "roof_tile21",
+     "shutters21_e",
+     "stone21",
+     "window_glass21"
+    ]
+   },
+   "bytes": 701596,
+   "nodes": [
+    "house21_e"
+   ],
+   "size_m": [
+    10.3,
+    13.097,
+    10.236
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:house21_e",
+   "frame": "harbour house front, 10 m wide (x -5..5), 9 m deep (z 0..-9), eaves at y 8.8, ridge along x at y 12.1, chimney top y 13.1; 3 floors, door at x -3.3; origin at the front-bottom-centre of the facade, facade facing +z (frames and the door step stand up to 0.7 m in front of it)"
+  },
+  {
+   "name": "lighthouse21",
+   "file": "models/blender/lighthouse21.glb",
+   "tags": [
+    "set",
+    "lighthouse",
+    "harbour",
+    "far",
+    "v21"
+   ],
+   "triangles": 6140,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "iron21_gallery",
+     "lamp_glass",
+     "lighthouse_bands",
+     "lighthouse_door",
+     "lighthouse_roof",
+     "lighthouse_stone",
+     "lighthouse_trim",
+     "window_glass21"
+    ]
+   },
+   "bytes": 773020,
+   "nodes": [
+    "lighthouse21"
+   ],
+   "size_m": [
+    5.56,
+    20.6,
+    5.98
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:lighthouse21",
+   "frame": "red-and-white banded round tower, origin at the base centre, door toward +z; r 2.4 at the base to 1.7 at y 16 (bands 2 m, white at the bottom); stone plinth r 2.78 to y 0.5; gallery floor at y 16.3 (deck r 2.55), rail r 2.47 at y 16.9 (0.6 m above the floor); lantern glass ('lamp_glass', r 1.12) y 16.95-18.46; red dome to y 19.84, iron vent ball at y 19.98, spike to 20.6"
+  },
+  {
+   "name": "musket",
+   "file": "models/blender/musket.glb",
+   "tags": [
+    "prop",
+    "hand",
+    "musket",
+    "weapon"
+   ],
+   "triangles": 336,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "musket_steel",
+     "musket_wood",
+     "sling_white"
+    ]
+   },
+   "bytes": 92568,
+   "nodes": [
+    "musket"
+   ],
+   "size_m": [
+    0.044,
+    1.75,
+    0.143
+   ],
+   "made_by": "tools/blender/lib_objects.py:musket",
+   "frame": "musket with bayonet along +y from the butt plate (origin), 1.70 m; the lock faces +z"
+  },
+  {
+   "name": "poplar_a",
+   "file": "models/blender/poplar_a.glb",
+   "tags": [
+    "background",
+    "tree",
+    "poplar"
+   ],
+   "triangles": 13632,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "lib_bark",
+     "lib_poplar_clumps"
+    ]
+   },
+   "bytes": 789616,
+   "nodes": [
+    "poplar_a"
+   ],
+   "size_m": [
+    2.33,
+    12.15,
+    2.479
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "a slim Lombardy poplar in November, 12 m, origin on the ground"
+  },
+  {
+   "name": "poplar_b",
+   "file": "models/blender/poplar_b.glb",
+   "tags": [
+    "background",
+    "tree",
+    "poplar"
+   ],
+   "triangles": 13632,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "lib_bark",
+     "lib_poplar_clumps"
+    ]
+   },
+   "bytes": 777752,
+   "nodes": [
+    "poplar_b"
+   ],
+   "size_m": [
+    2.453,
+    13.18,
+    2.223
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "a slim Lombardy poplar in November, 13 m, origin on the ground"
+  },
+  {
+   "name": "poplar_c",
+   "file": "models/blender/poplar_c.glb",
+   "tags": [
+    "background",
+    "tree",
+    "poplar"
+   ],
+   "triangles": 13632,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "lib_bark",
+     "lib_poplar_clumps"
+    ]
+   },
+   "bytes": 798228,
+   "nodes": [
+    "poplar_c"
+   ],
+   "size_m": [
+    2.321,
+    11.216,
+    2.304
+   ],
+   "made_by": "tools/blender/lib_objects.py:make",
+   "frame": "a slim Lombardy poplar in November, 11 m, origin on the ground"
+  },
+  {
+   "name": "post21_wood",
+   "file": "models/blender/post21_wood.glb",
+   "tags": [
+    "prop",
+    "post",
+    "mooring",
+    "wood",
+    "harbour",
+    "v21"
+   ],
+   "triangles": 372,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "iron21_band",
+     "oak21_weathered"
+    ]
+   },
+   "bytes": 124180,
+   "nodes": [
+    "post21_wood"
+   ],
+   "size_m": [
+    0.524,
+    1.755,
+    0.524
+   ],
+   "made_by": "tools/blender/lib_harbour21.py:post21_wood",
+   "frame": "weathered oak mooring post r 0.25, 1.30 m above ground (rounded top), an iron band at y 1.02-1.13 with four bolts; a 0.45 m tapered stub below the ground (for the tear-out); origin on the ground at its base centre, axis y"
+  },
+  {
+   "name": "powder_cart",
+   "file": "models/blender/powder_cart.glb",
+   "tags": [
+    "prop",
+    "cart",
+    "artillery"
+   ],
+   "triangles": 1228,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "iron_black",
+     "lib_cart_band",
+     "lib_cart_green",
+     "lib_cart_lid",
+     "lib_cart_shaft",
+     "lib_cart_wheel"
+    ]
+   },
+   "bytes": 149944,
+   "nodes": [
+    "powder_cart"
+   ],
+   "size_m": [
+    2.649,
+    1.26,
+    1.24
+   ],
+   "made_by": "tools/blender/lib_objects.py:powder_cart",
+   "frame": "powder cart 1.4 x 1.2, box top at 1.26, shafts toward -x, origin on the ground under the axle"
+  },
+  {
+   "name": "roofblock21_a",
+   "file": "models/blender/roofblock21_a.glb",
+   "tags": [
+    "set",
+    "houses",
+    "row",
+    "roofs",
+    "town",
+    "far",
+    "v21"
+   ],
+   "triangles": 3364,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "brick21_7b4e33",
+     "brick21_a9452f",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "paint21_1d1f24",
+     "paint21_1f3550",
+     "paint21_2f5a3c",
+     "paint21_b23a2e",
+     "plaster21t_2f4560",
+     "plaster21t_e6d6b4",
+     "plaster21t_ece7dc",
+     "roof_slate21",
+     "roof_tile21",
+     "stone21"
+    ]
+   },
+   "bytes": 759844,
+   "nodes": [
+    "roofblock21_a"
+   ],
+   "size_m": [
+    22.194,
+    16.697,
+    10.784
+   ],
+   "made_by": "tools/blender/lib_town21.py:roofblock21_a",
+   "frame": "back-row block of 4 joined narrow houses (5 m step, 6 m spout, 5.5 m bell, 5.5 m cornice), 22 m long (x -11..11), 10 m deep (z 0..-10), tops y 13.1/16.6/13.9/12.2; simple detail (white-framed dark windows, dark insets at the back) but full tile and slate roofs, chimneys and dormers for the aerial view; origin at the front-bottom-centre, fronts facing +z"
+  },
+  {
+   "name": "roofblock21_b",
+   "file": "models/blender/roofblock21_b.glb",
+   "tags": [
+    "set",
+    "houses",
+    "row",
+    "roofs",
+    "town",
+    "far",
+    "v21"
+   ],
+   "triangles": 2802,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "brick21_8d2f27",
+     "brick21_d27a3a",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "paint21_1d1f24",
+     "paint21_1f3550",
+     "paint21_2f5a3c",
+     "plaster21t_ece7dc",
+     "roof_slate21",
+     "roof_tile21",
+     "stone21"
+    ]
+   },
+   "bytes": 751820,
+   "nodes": [
+    "roofblock21_b"
+   ],
+   "size_m": [
+    20.24,
+    15.64,
+    10.784
+   ],
+   "made_by": "tools/blender/lib_town21.py:roofblock21_b",
+   "frame": "back-row block of 3 joined narrow houses (7 m cornice, 6 m neck, 7 m cornice), 20 m long (x -10..10), 10 m deep (z 0..-10), tops y 12.2/14.8/15.0; simple detail (white-framed dark windows, dark insets at the back) but full tile and slate roofs, chimneys and dormers for the aerial view; origin at the front-bottom-centre, fronts facing +z"
+  },
+  {
+   "name": "roofblock21_c",
+   "file": "models/blender/roofblock21_c.glb",
+   "tags": [
+    "set",
+    "houses",
+    "row",
+    "roofs",
+    "town",
+    "far",
+    "v21"
+   ],
+   "triangles": 2708,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "brick21_7b4e33",
+     "brick21_b04a32",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "paint21_1f3550",
+     "paint21_2f5a3c",
+     "paint21_b23a2e",
+     "plaster21t_2c2c31",
+     "plaster21t_e6d6b4",
+     "roof_slate21",
+     "roof_tile21",
+     "stone21"
+    ]
+   },
+   "bytes": 737468,
+   "nodes": [
+    "roofblock21_c"
+   ],
+   "size_m": [
+    19.155,
+    15.989,
+    10.35
+   ],
+   "made_by": "tools/blender/lib_town21.py:roofblock21_c",
+   "frame": "back-row block of 4 joined narrow houses (4.5 m spout, 5 m step, 4.5 m spout, 5 m step), 19 m long (x -9.5..9.5), 10 m deep (z 0..-10), tops y 13.0/15.9/13.0/13.1; simple detail (white-framed dark windows, dark insets at the back) but full tile and slate roofs, chimneys and dormers for the aerial view; origin at the front-bottom-centre, fronts facing +z"
+  },
+  {
+   "name": "rope_coil",
+   "file": "models/blender/rope_coil.glb",
+   "tags": [
+    "prop",
+    "rope"
+   ],
+   "triangles": 1606,
+   "texture": {
+    "size": 512,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "hemp_rope"
+    ]
+   },
+   "bytes": 109848,
+   "nodes": [
+    "rope_coil"
+   ],
+   "size_m": [
+    0.473,
+    0.17,
+    0.472
+   ],
+   "made_by": "tools/blender/lib_objects.py:rope_coil",
+   "frame": "a coil of hemp rope r 0.2, origin on the ground at its centre"
+  },
+  {
+   "name": "seal_stamp",
+   "file": "models/blender/seal_stamp.glb",
+   "tags": [
+    "prop",
+    "court",
+    "hand",
+    "seal"
+   ],
+   "triangles": 656,
+   "texture": {
+    "size": 512,
+    "normal": true,
+    "roughness_map": true,
+    "materials": [
+     "stamp_brass",
+     "stamp_walnut",
+     "stamp_wax"
+    ]
+   },
+   "bytes": 57560,
+   "nodes": [
+    "seal_stamp"
+   ],
+   "size_m": [
+    0.068,
+    0.172,
+    0.068
+   ],
+   "made_by": "tools/blender/lib_objects.py:seal_stamp",
+   "frame": "seal stamp standing on its die face (origin at the face centre), handle up +z in Blender (+y in three.js), 0.17 m tall"
+  },
+  {
+   "name": "sentence",
+   "file": "models/blender/sentence.glb",
+   "tags": [
+    "prop",
+    "court",
+    "paper",
+    "seal"
+   ],
+   "triangles": 652,
+   "texture": {
+    "size": 512,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "paper_sentence",
+     "seal_wax"
+    ]
+   },
+   "bytes": 56148,
+   "nodes": [
+    "sentence"
+   ],
+   "size_m": [
+    0.3,
+    0.018,
+    0.429
+   ],
+   "made_by": "tools/blender/lib_objects.py:sentence",
+   "frame": "the sentence sheet 0.30 x 0.40 lying flat (y up), centred, its top edge toward -z, red seal lower right (+x, +z), bottom edge curled up"
+  },
+  {
+   "name": "sentry_box",
+   "file": "models/blender/sentry_box.glb",
+   "tags": [
+    "set",
+    "bank",
+    "sentry"
+   ],
+   "triangles": 184,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "plank_grey",
+     "sentry_roof",
+     "sentry_stripes"
+    ]
+   },
+   "bytes": 123800,
+   "nodes": [
+    "sentry_box"
+   ],
+   "size_m": [
+    1.24,
+    2.8,
+    1.13
+   ],
+   "made_by": "tools/blender/lib_objects.py:sentry_box",
+   "frame": "black and yellow sentry box 1.0 x 0.9 x 2.8, origin on the ground, open toward +z"
+  },
+  {
+   "name": "shop21_baker",
+   "file": "models/blender/shop21_baker.glb",
+   "tags": [
+    "set",
+    "house",
+    "shop",
+    "baker",
+    "canal",
+    "town",
+    "v21"
+   ],
+   "triangles": 2684,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "awning21_c8402f",
+     "beam21",
+     "bread21",
+     "brick21_b04a32",
+     "crate21_planks",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_2f5a3c",
+     "picto21_dark",
+     "roof_tile21",
+     "sack21",
+     "sign21_board",
+     "stone21",
+     "wicker21"
+    ]
+   },
+   "bytes": 716320,
+   "nodes": [
+    "shop21_baker"
+   ],
+   "size_m": [
+    6.149,
+    13.695,
+    11.79
+   ],
+   "made_by": "tools/blender/lib_town21.py:shop21_baker",
+   "frame": "canal house, brick red step gable, 6 m wide (x -3..3), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 13.6; tile roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front); ground floor is a baker shop: big shop window, striped awning (out to z 1.55, low edge y 2.4), a hanging bread sign over the door (board y 3.0-3.7, out to z 1.3), goods on the ground in front (to z 1.2)"
+  },
+  {
+   "name": "shop21_chandler",
+   "file": "models/blender/shop21_chandler.glb",
+   "tags": [
+    "set",
+    "house",
+    "shop",
+    "chandler",
+    "canal",
+    "town",
+    "v21"
+   ],
+   "triangles": 4402,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "awning21_2f8a52",
+     "barrel21_staves",
+     "beam21",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_b23a2e",
+     "picto21_iron",
+     "plaster21t_2f4560",
+     "roof_tile21",
+     "rope21",
+     "sign21_board",
+     "stone21"
+    ]
+   },
+   "bytes": 701972,
+   "nodes": [
+    "shop21_chandler"
+   ],
+   "size_m": [
+    6.228,
+    14.926,
+    11.79
+   ],
+   "made_by": "tools/blender/lib_town21.py:shop21_chandler",
+   "frame": "canal house, dark blue neck gable, 6 m wide (x -3..3), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 14.8; tile roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front); ground floor is a chandler shop: big shop window, striped awning (out to z 1.55, low edge y 2.4), a hanging anchor sign over the door (board y 3.0-3.7, out to z 1.3), goods on the ground in front (to z 1.2)"
+  },
+  {
+   "name": "shop21_cloth",
+   "file": "models/blender/shop21_cloth.glb",
+   "tags": [
+    "set",
+    "house",
+    "shop",
+    "cloth",
+    "canal",
+    "town",
+    "v21"
+   ],
+   "triangles": 2260,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "awning21_2a9a95",
+     "beam21",
+     "brick21_d27a3a",
+     "cloth21_blue",
+     "cloth21_cream",
+     "cloth21_green",
+     "cloth21_ochre",
+     "cloth21_red",
+     "crate21_planks",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_1d1f24",
+     "picto21_steel",
+     "roof_slate21",
+     "sign21_board",
+     "stone21",
+     "wicker21"
+    ]
+   },
+   "bytes": 638760,
+   "nodes": [
+    "shop21_cloth"
+   ],
+   "size_m": [
+    6.74,
+    12.84,
+    11.824
+   ],
+   "made_by": "tools/blender/lib_town21.py:shop21_cloth",
+   "frame": "canal house, orange brick cornice front, 6.5 m wide (x -3.25..3.25), body 10 m deep (z 0..-10), 3 floors and a dormer, eaves y 9.0, top y 12.2; slate roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front); ground floor is a cloth shop: big shop window, striped awning (out to z 1.55, low edge y 2.4), a hanging scissors sign over the door (board y 3.0-3.7, out to z 1.3), goods on the ground in front (to z 1.2)"
+  },
+  {
+   "name": "shop21_fish",
+   "file": "models/blender/shop21_fish.glb",
+   "tags": [
+    "set",
+    "house",
+    "shop",
+    "fish",
+    "canal",
+    "town",
+    "v21"
+   ],
+   "triangles": 3852,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "awning21_2f6fa8",
+     "barrel21_staves",
+     "beam21",
+     "crate21_planks",
+     "fish21",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "paint21_1f3550",
+     "picto21_dark",
+     "plaster21t_ece7dc",
+     "roof_slate21",
+     "sign21_board",
+     "stone21"
+    ]
+   },
+   "bytes": 640364,
+   "nodes": [
+    "shop21_fish"
+   ],
+   "size_m": [
+    5.721,
+    14.013,
+    11.79
+   ],
+   "made_by": "tools/blender/lib_town21.py:shop21_fish",
+   "frame": "canal house, white bell gable, 5.5 m wide (x -2.75..2.75), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 13.9; slate roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front); ground floor is a fish shop: big shop window, striped awning (out to z 1.55, low edge y 2.4), a hanging fish sign over the door (board y 3.0-3.7, out to z 1.3), goods on the ground in front (to z 1.2)"
+  },
+  {
+   "name": "shop21_tavern",
+   "file": "models/blender/shop21_tavern.glb",
+   "tags": [
+    "set",
+    "house",
+    "shop",
+    "tavern",
+    "canal",
+    "town",
+    "v21"
+   ],
+   "triangles": 2082,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "awning21_e0822e",
+     "barrel21_staves",
+     "beam21",
+     "brick21_7b4e33",
+     "crate21_planks",
+     "foam21",
+     "frames21_white",
+     "glass21_town",
+     "inset21_dark",
+     "iron21_town",
+     "mug21_beer",
+     "mug21_pewter",
+     "paint21_2f5a3c",
+     "roof_tile21",
+     "sign21_board",
+     "stone21"
+    ]
+   },
+   "bytes": 724144,
+   "nodes": [
+    "shop21_tavern"
+   ],
+   "size_m": [
+    5.689,
+    13.633,
+    11.79
+   ],
+   "made_by": "tools/blender/lib_town21.py:shop21_tavern",
+   "frame": "canal house, brown brick spout gable, 5.5 m wide (x -2.75..2.75), body 10 m deep (z 0..-10), 3 floors plus the gable windows, eaves y 9.0, top y 13.5; tile roof, white frames, hoist beam at the top; origin at the front-bottom-centre of the facade, facade facing +z (frames, door steps, beam stand up to 1.2 m in front); ground floor is a tavern shop: big shop window, striped awning (out to z 1.55, low edge y 2.4), a hanging mug sign over the door (board y 3.0-3.7, out to z 1.3), goods on the ground in front (to z 1.2)"
+  },
+  {
+   "name": "shot_pile",
+   "file": "models/blender/shot_pile.glb",
+   "tags": [
+    "prop",
+    "shot",
+    "artillery"
+   ],
+   "triangles": 6720,
+   "texture": {
+    "size": 512,
+    "normal": false,
+    "roughness_map": true,
+    "materials": [
+     "shot_iron"
+    ]
+   },
+   "bytes": 229188,
+   "nodes": [
+    "shot_pile"
+   ],
+   "size_m": [
+    0.494,
+    0.387,
+    0.491
+   ],
+   "made_by": "tools/blender/lib_objects.py:shot_pile",
+   "frame": "a square pile of 30 iron balls r 0.062, origin on the ground at its centre"
+  },
+  {
+   "name": "sky_dome",
+   "file": "models/blender/sky_dome.glb",
+   "tags": [
+    "background",
+    "sky"
+   ],
+   "triangles": 3008,
+   "texture": {
+    "size": [
+     2048,
+     1024
+    ],
+    "normal": false,
+    "roughness_map": false
+   },
+   "bytes": 121340,
+   "nodes": [
+    "sky_dome"
+   ],
+   "size_m": [
+    2,
+    1.1,
+    2
+   ],
+   "made_by": "tools/blender/lib_objects.py:sky_dome",
+   "frame": "unit sphere (scale it to ~400 m, draw its inside, no fog), painted day sky as the emissive map; the clouds are lit from azimuth 200 deg (Blender) = three.js direction (-0.94, 0, 0.34): turn the dome about y to put that on the sun"
+  },
+  {
+   "name": "stall21",
+   "file": "models/blender/stall21.glb",
+   "tags": [
+    "prop",
+    "market",
+    "stall",
+    "shop",
+    "town",
+    "v21"
+   ],
+   "triangles": 2234,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "apple21",
+     "awning21_c8402f",
+     "cabbage21",
+     "carrot21",
+     "crate21_planks",
+     "pear21",
+     "sack21",
+     "stall21_wood",
+     "wicker21"
+    ]
+   },
+   "bytes": 226636,
+   "nodes": [
+    "stall21"
+   ],
+   "size_m": [
+    3.654,
+    2.599,
+    1.789
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:stall21",
+   "frame": "market stall 2.4 x 1.2 m: wooden counter (top y 0.92) facing +z, red-and-cream striped canopy sloping from y 2.55 at the back to y 2.15 at the front (out to z 1.0, valance to y 1.92), baskets of apples, cabbages and pears on the counter, a crate of carrots (x +1.55) and a sack (x -1.55) beside it; origin on the ground at the counter centre"
+  },
+  {
+   "name": "straw_bundle",
+   "file": "models/blender/straw_bundle.glb",
+   "tags": [
+    "prop",
+    "straw",
+    "charge"
+   ],
+   "triangles": 2280,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "hemp_rope",
+     "lib_straw"
+    ]
+   },
+   "bytes": 409392,
+   "nodes": [
+    "straw_bundle"
+   ],
+   "size_m": [
+    0.402,
+    1.161,
+    0.402
+   ],
+   "made_by": "tools/blender/lib_objects.py:straw_bundle",
+   "frame": "a 1.0 m bundle of pale gold straw lying along +x, r 0.17, centred, underside on the ground"
+  },
+  {
+   "name": "sty_cannon",
+   "file": "models/blender/sty_cannon.glb",
+   "tags": [
+    "prop",
+    "cannon",
+    "naval",
+    "stylized",
+    "carriage"
+   ],
+   "triangles": 16080,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "sty_bore",
+     "sty_fit",
+     "sty_iron",
+     "sty_red",
+     "sty_truck"
+    ]
+   },
+   "bytes": 531140,
+   "nodes": [
+    "sty_cannon"
+   ],
+   "size_m": [
+    1.888,
+    0.836,
+    0.89
+   ],
+   "made_by": "tools/blender/lib_stylized.py:sty_cannon",
+   "frame": "naval gun on a red four-truck carriage, muzzle along +x (muzzle face x 0.82), barrel axis y 0.62, trunnions at x -0.10; carriage x -0.62..0.55, width z -0.47..0.47; origin on the deck at the carriage centre"
+  },
+  {
+   "name": "sty_crate",
+   "file": "models/blender/sty_crate.glb",
+   "tags": [
+    "prop",
+    "crate",
+    "cargo",
+    "ship",
+    "stylized"
+   ],
+   "triangles": 6024,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "sty_crate_iron",
+     "sty_crate_post",
+     "sty_crate_wood"
+    ]
+   },
+   "bytes": 363848,
+   "nodes": [
+    "sty_crate"
+   ],
+   "size_m": [
+    0.902,
+    0.88,
+    0.902
+   ],
+   "made_by": "tools/blender/lib_stylized.py:sty_crate",
+   "frame": "0.8 m cargo crate: boards, braces, corner posts, iron corners and lid straps; origin on the ground at its centre, lid top y 0.87"
+  },
+  {
+   "name": "sty_wheel",
+   "file": "models/blender/sty_wheel.glb",
+   "tags": [
+    "prop",
+    "wheel",
+    "tyre",
+    "plane",
+    "stylized"
+   ],
+   "triangles": 30456,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "sty_bolt",
+     "sty_cap",
+     "sty_hub",
+     "sty_leg",
+     "sty_rubber"
+    ]
+   },
+   "bytes": 959704,
+   "nodes": [
+    "sty_wheel"
+   ],
+   "size_m": [
+    1.365,
+    2.314,
+    0.745
+   ],
+   "made_by": "tools/blender/lib_stylized.py:sty_wheel",
+   "frame": "biplane landing-gear wheel: tyre r 0.56 (centre y 0.56), axle along z, legs behind it at z -0.3 rising to y 2.3; origin on the ground under the tyre"
+  },
+  {
+   "name": "tar_barrel",
+   "file": "models/blender/tar_barrel.glb",
+   "tags": [
+    "prop",
+    "barrel",
+    "tar",
+    "charge"
+   ],
+   "triangles": 3660,
+   "texture": {
+    "size": 1024,
+    "normal": false,
+    "roughness_map": true,
+    "materials": [
+     "iron_black",
+     "tar_barrel_wood"
+    ]
+   },
+   "bytes": 290188,
+   "nodes": [
+    "tar_barrel"
+   ],
+   "size_m": [
+    0.48,
+    0.62,
+    0.48
+   ],
+   "made_by": "tools/blender/lib_objects.py:tar_barrel",
+   "frame": "r 0.24 h 0.62, origin on the ground at its centre; tar runs glossy (roughness map)"
+  },
+  {
+   "name": "teacup23",
+   "file": "models/blender/teacup23.glb",
+   "tags": [
+    "prop",
+    "cup",
+    "teacup",
+    "china",
+    "cafe",
+    "v23"
+   ],
+   "triangles": 1680,
+   "texture": {
+    "size": 512,
+    "normal": false,
+    "roughness_map": false,
+    "materials": [
+     "gold_china_rim",
+     "paint_china_band",
+     "paint_china_cup",
+     "paint_china_saucer",
+     "tea_surface"
+    ]
+   },
+   "bytes": 93592,
+   "nodes": [
+    "teacup23"
+   ],
+   "size_m": [
+    0.167,
+    0.069,
+    0.167
+   ],
+   "made_by": "tools/blender/lib_seaside23.py:teacup23",
+   "frame": "white china teacup (r 0.053, 0.07 high) on its saucer (r 0.082); gold rim, blue band, handle toward +x; origin under the saucer at its centre (stand it on a table top)"
+  },
+  {
+   "name": "tent",
+   "file": "models/blender/tent.glb",
+   "tags": [
+    "set",
+    "tent",
+    "camp"
+   ],
+   "triangles": 744,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "hemp_rope",
+     "lib_canvas",
+     "lib_canvas_dark"
+    ]
+   },
+   "bytes": 98572,
+   "nodes": [
+    "tent"
+   ],
+   "size_m": [
+    3.509,
+    1.856,
+    2.46
+   ],
+   "made_by": "tools/blender/lib_objects.py:tent",
+   "frame": "ridge tent 2.5 x 2.4, ridge along z, 1.7 tall, door toward +z, origin on the ground"
+  },
+  {
+   "name": "torch",
+   "file": "models/blender/torch.glb",
+   "tags": [
+    "prop",
+    "hand",
+    "torch"
+   ],
+   "triangles": 152,
+   "texture": {
+    "size": 512,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "torch_rag",
+     "torch_wood"
+    ]
+   },
+   "bytes": 25632,
+   "nodes": [
+    "torch.001"
+   ],
+   "size_m": [
+    0.104,
+    0.72,
+    0.101
+   ],
+   "made_by": "tools/blender/lib_objects.py:torch",
+   "frame": "pitch torch, origin at the grip, up +y; head top at 0.47 (the engine draws the flame there)"
+  },
+  {
+   "name": "tree21_a",
+   "file": "models/blender/tree21_a.glb",
+   "tags": [
+    "set",
+    "tree",
+    "street",
+    "town",
+    "v21"
+   ],
+   "triangles": 4166,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "bark21",
+     "leaves21"
+    ]
+   },
+   "bytes": 324400,
+   "nodes": [
+    "tree21_a"
+   ],
+   "size_m": [
+    6.282,
+    9.375,
+    6.199
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:tree21_a",
+   "frame": "round-crowned street tree 9 m, crown r 2.7 centred at y 6.0, bright green lumpy crown, brown trunk; origin on the ground at the trunk centre"
+  },
+  {
+   "name": "tree21_b",
+   "file": "models/blender/tree21_b.glb",
+   "tags": [
+    "set",
+    "tree",
+    "street",
+    "town",
+    "v21"
+   ],
+   "triangles": 4166,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "bark21",
+     "leaves21"
+    ]
+   },
+   "bytes": 318544,
+   "nodes": [
+    "tree21_b"
+   ],
+   "size_m": [
+    6.713,
+    7.966,
+    6.829
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:tree21_b",
+   "frame": "round-crowned street tree 7.5 m, crown r 3 centred at y 5.0, bright green lumpy crown, brown trunk; origin on the ground at the trunk centre"
+  },
+  {
+   "name": "tree21_c",
+   "file": "models/blender/tree21_c.glb",
+   "tags": [
+    "set",
+    "tree",
+    "street",
+    "town",
+    "v21"
+   ],
+   "triangles": 1774,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "bark21",
+     "guard21_white",
+     "leaves21"
+    ]
+   },
+   "bytes": 279540,
+   "nodes": [
+    "tree21_c"
+   ],
+   "size_m": [
+    2.641,
+    4.413,
+    2.837
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:tree21_c",
+   "frame": "young round-crowned street tree 4.2 m, crown r 1.3 centred at y 2.9, bright green lumpy crown, brown trunk, white square guard 0.9 m, 1.15 m high; origin on the ground at the trunk centre"
+  },
+  {
+   "name": "vienna_skyline",
+   "file": "models/blender/vienna_skyline.glb",
+   "tags": [
+    "background",
+    "town",
+    "vienna",
+    "skyline"
+   ],
+   "triangles": 1620,
+   "texture": {
+    "size": 2048,
+    "normal": false,
+    "roughness_map": true,
+    "materials": [
+     "lib_copper",
+     "lib_skyline_palace",
+     "lib_skyline_roof",
+     "lib_skyline_stone"
+    ]
+   },
+   "bytes": 564924,
+   "nodes": [
+    "vienna_skyline"
+   ],
+   "size_m": [
+    237.878,
+    113.0,
+    27.9
+   ],
+   "made_by": "tools/blender/lib_objects.py:vienna_skyline",
+   "frame": "240 m of skyline, ground at y 0, front at z +9: St Stephen's spire (113 m) at x +38, the great dome (65 m) at x -40; meant 200-260 m away, scale it down to fit the frame"
+  },
+  {
+   "name": "wagon21",
+   "file": "models/blender/wagon21.glb",
+   "tags": [
+    "prop",
+    "vehicle",
+    "wagon",
+    "cart",
+    "horse",
+    "town",
+    "v21"
+   ],
+   "triangles": 2392,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "iron21_town",
+     "paint21_2f5a3c",
+     "paint21_8a6440",
+     "paint21_a83a2c",
+     "paint21_d9a62e"
+    ]
+   },
+   "bytes": 274812,
+   "nodes": [
+    "wagon21"
+   ],
+   "size_m": [
+    5.383,
+    1.56,
+    1.68
+   ],
+   "made_by": "tools/blender/lib_town21_props.py:wagon21",
+   "frame": "open goods wagon (no horse, empty bed): red plank bed x -1.4..1.25, floor at y 0.86, sides to y 1.36, green stakes and top rail to y 1.42, plank seat at the front (y 1.56), mustard-yellow spoked wheels (rear r 0.52 at x -0.85, front r 0.42 at x 0.85, track 1.48), wooden shafts toward +x to x 3.95; origin on the ground between the axles, width along z"
+  },
+  {
+   "name": "white_flag",
+   "file": "models/blender/white_flag.glb",
+   "tags": [
+    "prop",
+    "hand",
+    "flag",
+    "white"
+   ],
+   "triangles": 884,
+   "texture": {
+    "size": 1024,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "flag_white",
+     "pole_wood"
+    ]
+   },
+   "bytes": 95660,
+   "nodes": [
+    "white_flag"
+   ],
+   "size_m": [
+    1.159,
+    2.655,
+    0.217
+   ],
+   "made_by": "tools/blender/lib_objects.py:white_flag",
+   "frame": "white flag on a 2.6 m pole, origin at the pole foot, the cloth flies toward +x"
+  },
+  {
+   "name": "yard_ground",
+   "file": "models/blender/yard_ground.glb",
+   "tags": [
+    "set",
+    "ground",
+    "bank",
+    "dirt"
+   ],
+   "triangles": 6700,
+   "texture": {
+    "size": 2048,
+    "normal": true,
+    "roughness_map": false,
+    "materials": [
+     "lib_cobble",
+     "lib_yard"
+    ]
+   },
+   "bytes": 504412,
+   "nodes": [
+    "yard_ground"
+   ],
+   "size_m": [
+    13.0,
+    0.04,
+    16.0
+   ],
+   "made_by": "tools/blender/lib_objects.py:yard_ground",
+   "frame": "13 x 16 m, centred, ground at y 0 (+-6 mm); the cobbled apron (6 x 2.6 m) at z -6.7 (the bridge end); ruts along z at x -0.3 and 0.9"
+  }
+ ]
+}

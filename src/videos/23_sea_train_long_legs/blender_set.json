@@ -1,0 +1,15 @@
+{
+  "dir": "sets/23_sea_train_long_legs",
+  "blend": "23_sea_train_long_legs.blend",
+  "pre": [
+    "grade.py"
+  ],
+  "scene": ".",
+  "layer": "../../tools/blender_set_kit/layer",
+  "composite": "composite.py",
+  "query": "kit=1&snow=0",
+  "frames": [
+    0,
+    2399
+  ]
+}

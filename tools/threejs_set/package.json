@@ -1,0 +1,18 @@
+{
+  "name": "threejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "SEE LICENSE IN ../../LICENSE",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.187.0",
+    "ws": "^8.23.4"
+  }
+}

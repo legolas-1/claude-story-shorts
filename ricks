@@ -1,0 +1,290 @@
+#!/bin/bash
+# The Ricks kit's one command. Everything a video needs runs from here, inside this folder only:
+# .env (ElevenLabs key), .venv (Python: Whisper, flicker check), node_modules (Remotion, Three.js).
+#
+#   ./ricks setup                       check the folder has what it needs (node_modules, .venv, .env key, ffmpeg);
+#                                       ./setup.sh installs them
+#   ./ricks script <file>               code checks on a story file (scripts/NN_slug.md): length, hook, twists, header lines
+#   ./ricks new <video>                 copy src/videos/_template to src/videos/<video>, make public/<video>/
+#   ./ricks voice <video> [take]        record public/<video>/take<N>.mp3 from script_tts.txt (Clancy, Eleven v4)
+#                                       and make it voice.wav; extra ElevenLabs options after --, e.g. -- --speed 1.1
+#   ./ricks use-take <video> <take>     make voice.wav from an earlier take
+#   ./ricks words <video> [--fix "A sleep=>Asleep" ...]   time every word (Whisper) and write timeline.ts
+#   ./ricks check <video>               typecheck + every gate (exit 1 on a hard fail)
+#   ./ricks flicker <video> [frames]    flicker gate on 20-frame windows (exit 1 on a fail)
+#   ./ricks stills <video> [frames]     Full-light stills, one at a time, and a contact sheet
+#                                       (default: a frame early and late in every shot), then the bare-wall check
+#   ./ricks walls <video> [frames...]   bare-wall gate: renders blur-free stills (exp dof=0) to out/<video>_walls and checks
+#                                       them (set dressing is judged without the lens blur, LIGHT v10)
+#   ./ricks walls <video> <label>       the same check on out/<video>_<label>.mp4 every 0.5 s: a warning only (blur hides dressing)
+#   ./ricks light <video> [label]       LIGHT v10 check (kit-docs 19): dark field behind heads, depth blur, cool shadows,
+#                                       colour script; on out/<video>_<label>.mp4 (every 3rd frame) or on the stills
+#   ./ricks blank <video> [label]       BLANK check: fails a frame with almost no detail (stills, or a render every 0.5 s)
+#   ./ricks surfaces <video> [frames]   surface gates (kit-docs 25) on blur-free stills: ink line on the set, loud ground
+#   ./ricks blender list                the Blender object library (public/models/blender/index.json): name, tags, size
+#   ./ricks blender <name ...>          model, bake and export library objects headless (tools/blender/lib_objects.py,
+#                                       kit-docs 30); `./ricks blender cast [who ...]` for the cast's bodies
+#                                       pattern, rimmed ground marks, contact shade; EXP=nosurf ... checks the old look
+#   ./ricks blenderset init|take|build|check|frames <video>   the Blender set kit (kit-docs 41): scaffold sets/<video>/,
+#                                       dump the camera take, build the .blend headless, check it (BLENDERSET: PASS),
+#                                       final-look stills through the three.js WebGPU renderer
+#   ./ricks meshy import <video> <name> [glb]   the newest Meshy_AI_*.glb in ~/Downloads (made in Meshy through Chrome)
+#                                       cut to 100k tris with its textures, grounded, to models_src/meshy/<video>/<name>.glb
+#   ./ricks render <video> <label> [--full]   out/<video>_<label>.mp4 + _sheet.png; half size (540x960) unless --full
+#   ./ricks upload-copy <video> <label> out/<video>_<label>_upload.mp4, HEVC under 10 MB. Not for YouTube since 2026-12-27:
+#                                       the Upload node sends the original render in parts (kit-docs 44 I5)
+#   ./ricks selftest                    the kit's own acts never bounce, the BOUNCE and WHIPLEN maths, the look switch's
+#                                       composite and its measures (no video needed)
+#   ./ricks rule add <video> "text" [--check NAME] [--source "note on v2"]   a numbered rule (V1 ...) of the video
+#   ./ricks rule init|list|md|names|base [video]   the video's rules (kit-docs 32; base: kit-docs/RULES_BASE.md)
+#   ./ricks rule set-check <video> <V#> <NAME>      the check that tests a rule
+#   ./ricks production <video> [check|md|times]    the production table (gags on words), production.md with frames
+#   ./ricks setspec <video>             the set spec SETS.md: parts, material, light, 15+ things the code animates
+#   ./ricks lookalike <video> <label>   one frame a second of a render; two in a row alike (SSIM > 0.70) fail
+#   ./ricks sound <video> <label> [--under 27]     music and effects options to listen to (out/<video>_<label>_mix<k>.wav)
+#   ./ricks sound <video> <label> --pick <k>       the picked mix on the full-size picture: out/<video>_<label>_final.mp4
+#   ./ricks sound <video> <label> --review         the voice and the effects, no music, on the render the user reviews
+#                                                  (--picture FILE --start S for one chunk of the video)
+#   ./ricks status <video>              which steps are done, as JSON
+#   ./ricks archive <video> [--apply]   a finished video's out/<video>_* files into out/videos/<video>/ (dry run first)
+#   ./ricks scout leads [--months 6] [--out FILE]   story leads: Wikipedia Did-you-know hooks + odd news
+#   ./ricks scout crowd "words" [...]   how many Shorts already tell each story (TAKEN / CROWDED / OPEN)
+set -uo pipefail
+cd "$(dirname "$0")"
+RICKS=$(pwd)
+PY="$RICKS/.venv/bin/python"
+# the look switch (kit-docs 45): SZ=1 / SZ=0 before a command overrides the story's own line in look.ts. A Remotion
+# bundle only sees REMOTION_* names, so the plain render, the stills and the studio get it under that name too.
+case "${SZ:-}" in 0|1) export SZ REMOTION_SZ="$SZ" ;; esac
+# the voice: ELEVENLABS_VOICE_ID in the environment or in .env, else the kit's default voice (Clancy)
+VOICE_FROM_ENV=$(grep -E '^ELEVENLABS_VOICE_ID=' .env 2>/dev/null | head -1 | cut -d= -f2- | tr -d "\"' ")
+CLANCY=${ELEVENLABS_VOICE_ID:-${VOICE_FROM_ENV:-FLpz0UhC9a7CIfUSBo6S}}
+
+die() { echo "ricks: $*" >&2; exit 2; }
+need_video() { [ -n "${1:-}" ] || die "name the video, e.g. 12_receipt"; [ -d "src/videos/$1" ] || die "no src/videos/$1 (run: ./ricks new $1)"; }
+quiet_npx() { grep -v "npm warn\|DEPRECAT\|require(\|trace-dep\|ExperimentalWarning"; }
+
+cmd_setup() {
+  local ok=1
+  [ -d node_modules/remotion ] && echo "ok   node_modules" || { echo "MISS node_modules: run ./setup.sh (or npm install)"; ok=0; }
+  [ -x "$PY" ] && "$PY" -c "import faster_whisper, numpy, PIL, httpx" 2>/dev/null && echo "ok   .venv" \
+    || { echo "MISS .venv: run ./setup.sh (or python3 -m venv .venv && .venv/bin/pip install -r requirements.txt)"; ok=0; }
+  [ -x "$PY" ] && "$PY" -c "import sys; sys.path.insert(0,'tools'); import ricks_env; sys.exit(0 if ricks_env.has_key() else 1)" 2>/dev/null \
+    && echo "ok   .env key" || { echo "MISS .env key: open .env and paste your ElevenLabs key after ELEVENLABS_API_KEY= (only ./ricks voice needs it)"; ok=0; }
+  command -v ffmpeg >/dev/null && echo "ok   ffmpeg" || { echo "MISS ffmpeg"; ok=0; }
+  echo "disk $(df -h / | awk 'NR==2{print $4}') free"
+  [ $ok = 1 ]
+}
+
+cmd_new() {
+  local v=${1:-}; [[ "$v" =~ ^[0-9]{2}_[a-z0-9_]+$ ]] || die "video names look like 13_tire_chalk"
+  [ -e "src/videos/$v" ] && die "src/videos/$v already exists"
+  cp -R src/videos/_template "src/videos/$v" && mkdir -p "public/$v" && echo "made src/videos/$v and public/$v"
+  # kit-docs 32: a new video runs the process (rules.json, the STILL / NOVELTY / THREEBEAT gates); a _look sample does not
+  [[ "$v" == *_look ]] || "$PY" tools/rules.py init "$v"
+}
+
+to_wav() { ffmpeg -v error -y -i "$1" -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -ac 1 "$2" && echo "voice.wav from $(basename "$1")"; }
+
+cmd_voice() {
+  local v=${1:-}; need_video "$v"; shift
+  local take=1; [[ "${1:-}" =~ ^[0-9]+$ ]] && { take=$1; shift; }
+  [ "${1:-}" = "--" ] && shift
+  local src="src/videos/$v/script_tts.txt" out="public/$v/take$take.mp3"
+  [ -f "$src" ] || die "write $src first (the script with delivery tags)"
+  mkdir -p "public/$v"
+  "$PY" tools/eleven_voice.py --script "$src" --voice "$CLANCY" --model eleven_v4 --stability 0.5 --style 0 \
+    --speed 1.2 --out "$out" "$@" || exit 1
+  to_wav "$out" "public/$v/voice.wav"
+  echo "length $(ffprobe -v error -show_entries format=duration -of csv=p=0 "public/$v/voice.wav") s"
+}
+
+cmd_use_take() {
+  local v=${1:-}; need_video "$v"; local f="public/$v/take${2:?take number}.mp3"
+  [ -f "$f" ] || die "no $f"; to_wav "$f" "public/$v/voice.wav"
+}
+
+cmd_words() {   # then the production table gets the real frames of its words (kit-docs 32)
+  local v=${1:-}; need_video "$v"; shift; "$PY" tools/words.py "$v" "$@" || return 1
+  [ -f "src/videos/$v/production.json" ] && "$PY" tools/production.py md "$v"; return 0
+}
+
+cmd_check() {
+  local v=${1:-}; need_video "$v"
+  local tsc; tsc=$(npx tsc --noEmit -p "src/videos/$v/tsconfig.json" 2>&1 | grep -v "IntrinsicElements\|TS2591" | grep "error TS")
+  if [ -n "$tsc" ]; then echo "TYPECHECK: FAIL"; echo "$tsc" | head -30; return 1; fi
+  echo "TYPECHECK: PASS"
+  # kit-docs 32 and 44: the process gates (STILL, NOVELTY, THREEBEAT, BOUNCE, WHIPLEN, NOKICK) are hard for a video with rules.json; the production
+  # table's gags count as something new; the EVENTS line goes to out/<video>_events.json for the Sound step
+  local proc gags tmp rc; proc=$("$PY" tools/rules.py process "$v" 2>/dev/null || echo 0)
+  gags=$("$PY" -c "import json,sys; print(','.join(str(r['t']) for r in json.load(sys.stdin)))" < <("$PY" tools/production.py times "$v" 2>/dev/null) 2>/dev/null)
+  tmp=$(mktemp); mkdir -p out
+  VIDEO=$v RICKS_PROCESS=$proc RICKS_GAGS=$gags npx tsx --tsconfig "src/videos/$v/tsconfig.json" src/engine/check/gates.ts > "$tmp" 2>&1; rc=$?
+  grep '^EVENTS ' "$tmp" | tail -1 | cut -c8- > "out/${v}_events.json"
+  grep -v '^EVENTS ' "$tmp" | quiet_npx
+  rm -f "$tmp"; return $rc
+}
+
+cmd_flicker() { local v=${1:-}; need_video "$v"; shift; PY="$PY" tools/check_flicker.sh "$v" "$@"; }
+
+default_frames() {   # a frame 0.5 s into every shot and one 0.5 s before it ends
+  "$PY" - "src/videos/$1/timeline.ts" <<'EOF'
+import json, re, sys
+src = open(sys.argv[1]).read()
+starts = sorted(json.loads(re.search(r"SHOT_START[^=]*=\s*(\{.*?\});", src).group(1)).values())
+end = round(float(re.search(r"END_REAL\s*=\s*([\d.]+)", src).group(1)) * 30)
+frames = []
+for a, b in zip(starts, starts[1:] + [end]):
+    frames += [a + 15, max(a + 15, b - 15)]
+print(" ".join(str(f) for f in sorted(set(frames))))
+EOF
+}
+
+render_stills() {   # render_stills <video> <dir> <props-json> <frames...>: Full-light stills, one at a time
+  local v=$1 dir=$2 props=$3; shift 3
+  local b; b=$(mktemp -d)/bundle
+  rm -rf "$dir"; mkdir -p "$dir"
+  VIDEO=$v REMOTION_LOOK=full npx remotion bundle src/index.ts --out-dir "$b" --log=error || exit 1
+  for f in "$@"; do   # one at a time: parallel stills fail without a word
+    VIDEO=$v REMOTION_LOOK=full npx remotion still "$b" Video "$dir/f$(printf %05d "$f").jpg" --frame="$f" \
+      --props="$props" --timeout=240000 --log=error || echo "still $f failed"
+  done
+  rm -rf "$(dirname "$b")"
+  ls "$dir"/f*.jpg >/dev/null 2>&1 || die "no stills were made"
+}
+
+cmd_stills() {
+  local v=${1:-}; need_video "$v"; shift
+  local frames="$*"; [ -n "$frames" ] || frames=$(default_frames "$v") || die "could not read src/videos/$v/timeline.ts"
+  local dir="out/${v}_stills"
+  # shellcheck disable=SC2086
+  render_stills "$v" "$dir" '{}' $frames
+  local n; n=$(ls "$dir"/f*.jpg 2>/dev/null | wc -l | tr -d ' ')
+  ffmpeg -v error -y -pattern_type glob -i "$dir/f*.jpg" -vf "scale=270:480,tile=8x$(( (n + 7) / 8 ))" -frames:v 1 "$dir/sheet.jpg"
+  echo "$n stills, sheet: $dir/sheet.jpg"
+  "$PY" tools/check_light.py "$dir"/f*.jpg || true   # LIGHT v10 (kit-docs 19): reported, the stills stay
+  echo "walls: run ./ricks walls $v (blur-free stills; the wall gate)"
+}
+
+cmd_walls() {   # bare-wall gate on blur-free stills; on a render (label) a warning only, as lens blur hides dressing
+  local v=${1:-}; need_video "$v"; shift
+  if [ $# -eq 1 ] && [ -f "out/${v}_$1.mp4" ]; then
+    "$PY" tools/check_walls.py --video "out/${v}_$1.mp4" --every 0.5 || echo "(warning only: lens blur on a render hides dressing; the gate is ./ricks walls $v)"
+    return 0
+  fi
+  local frames="$*"; [ -n "$frames" ] || frames=$(default_frames "$v") || die "could not read src/videos/$v/timeline.ts"
+  # shellcheck disable=SC2086
+  render_stills "$v" "out/${v}_walls" '{"exp":"dof=0"}' $frames
+  "$PY" tools/check_walls.py "out/${v}_walls"/f*.jpg
+}
+
+cmd_surfaces() {   # surface gates (kit-docs 25) on blur-free stills: line on the set, ground pattern, contact shade
+  local v=${1:-}; need_video "$v"; shift
+  local frames="$*"; [ -n "$frames" ] || frames=$(default_frames "$v") || die "could not read src/videos/$v/timeline.ts"
+  local e="${EXP:+$EXP+}dof=0"   # EXP=nosurf ./ricks surfaces <video> checks the look before SURFACES v11
+  # shellcheck disable=SC2086
+  render_stills "$v" "out/${v}_surf" "{\"exp\":\"$e\"}" $frames
+  # shellcheck disable=SC2086
+  render_stills "$v" "out/${v}_surf_hero" "{\"exp\":\"$e+inkhero\"}" $frames
+  # shellcheck disable=SC2086
+  render_stills "$v" "out/${v}_surf_nocontact" "{\"exp\":\"$e+nocontact\"}" $frames
+  "$PY" tools/check_surfaces.py "out/${v}_surf" "out/${v}_surf_hero" "out/${v}_surf_nocontact"
+}
+
+cmd_light() {   # LIGHT v10 check: on a render (every 3rd frame) or, with no label, on the last stills (no colour script on stills)
+  local v=${1:-}; need_video "$v"; local label=${2:-}
+  if [ -n "$label" ]; then local f="out/${v}_${label}.mp4"; [ -f "$f" ] || die "no $f"; "$PY" tools/check_light.py "$f"
+  else ls "out/${v}_stills"/f*.jpg >/dev/null 2>&1 || die "no stills (run: ./ricks stills $v)"; "$PY" tools/check_light.py "out/${v}_stills"/f*.jpg; fi
+}
+
+cmd_blank() {   # BLANK (2026-12-19): no near-blank frame (almost no detail, like video 22's old Apple frames); stills or a render
+  local v=${1:-}; need_video "$v"; local label=${2:-}
+  if [ -n "$label" ]; then local f="out/${v}_${label}.mp4"; [ -f "$f" ] || die "no $f"; "$PY" tools/check_blank.py "$f"
+  else ls "out/${v}_stills"/f*.jpg >/dev/null 2>&1 || die "no stills (run: ./ricks stills $v)"; "$PY" tools/check_blank.py "out/${v}_stills"/f*.jpg; fi
+}
+
+cmd_render() {   # half size for tests, --full for the final (kit-docs 32)
+  local v=${1:-}; need_video "$v"; local label=${2:?label, e.g. v1}; local scale=0.5
+  [ "${3:-}" = "--full" ] && scale=1
+  RICKS_SCALE=$scale tools/render.sh "$v" "$label"
+}
+
+cmd_rule() { local c=${1:-names}; shift || true; "$PY" tools/rules.py "$c" "$@"; }
+cmd_production() { local v=${1:-}; need_video "$v"; "$PY" tools/production.py "${2:-check}" "$v"; }
+cmd_setspec() { local v=${1:-}; need_video "$v"; shift; "$PY" tools/setspec.py "$v" "$@"; }
+cmd_lookalike() {
+  local v=${1:-}; need_video "$v"; local f="out/${v}_${2:?label}.mp4"; [ -f "$f" ] || die "no $f"
+  "$PY" tools/check_lookalike.py "$f"
+}
+cmd_sound() {
+  local v=${1:-}; need_video "$v"; local label=${2:?label, e.g. v3}; shift 2
+  if [ "${1:-}" = "--pick" ]; then "$PY" tools/sound.py final "$v" "$label" "${2:?option number}"
+  elif [ "${1:-}" = "--review" ]; then shift; "$PY" tools/sound.py review "$v" "$label" "$@"
+  else "$PY" tools/sound.py options "$v" "$label" "$@"; fi
+}
+
+cmd_upload_copy() {   # 2-pass HEVC sized for 9.6 MB; Chrome's upload tool takes at most 10 MB
+  local v=${1:-}; local label=${2:?label}; local src="out/${v}_${label}.mp4" dst="out/${v}_${label}_upload.mp4"
+  [ -f "out/${v}_${label}_final.mp4" ] && src="out/${v}_${label}_final.mp4"   # the sound step's full-size mix
+  [ -f "$src" ] || die "no $src (run: ./ricks render $v $label)"
+  local dur kbps log; dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$src")
+  kbps=$(awk -v d="$dur" 'BEGIN{printf "%d", 9600000 * 8 / d / 1000 - 96 - 40}'); log=$(mktemp -d)/x265
+  for try in 1 2 3; do
+    ffmpeg -v error -y -i "$src" -c:v libx265 -b:v "${kbps}k" -x265-params "pass=1:stats=$log.log:log-level=error" -an -f null /dev/null &&
+    ffmpeg -v error -y -i "$src" -c:v libx265 -b:v "${kbps}k" -x265-params "pass=2:stats=$log.log:log-level=error" \
+      -tag:v hvc1 -c:a aac -b:a 96k -movflags +faststart "$dst" || exit 1
+    local size; size=$(stat -f %z "$dst")
+    [ "$size" -lt 10000000 ] && { echo "$dst  $size bytes  ${kbps}k"; return 0; }
+    kbps=$(( kbps * 92 / 100 ))
+  done
+  die "could not get $dst under 10 MB"
+}
+
+cmd_blender() {   # the Blender object library (kit-docs 30): list it, or build objects headless (bpy)
+  local idx=public/models/blender/index.json
+  if [ "${1:-list}" = "list" ]; then
+    "$PY" -c "import json,sys; d=json.load(open('$idx'))
+for o in d['objects']: print(f\"{o['name']:22s} {o['triangles']:6d} tris {o['bytes']//1024:5d} KB  {', '.join(o['tags'])}  | {o['frame']}\")"
+    return
+  fi
+  command -v blender >/dev/null || die "blender is not on the PATH"
+  local free; free=$(df -k / | awk 'NR==2{print int($4/1048576)}')
+  [ "$free" -ge 4 ] || die "only ${free} GB free on the disk: free some before baking"
+  local script=tools/blender/lib_objects.py
+  if [ "$1" = "cast" ]; then script=tools/blender/lib_cast.py; shift; fi
+  blender -b --factory-startup --python-exit-code 1 -P "$script" -- "$@" 2>&1 | grep -E "^(GLB|DONE)|Error|Traceback|unknown" 
+  return "${PIPESTATUS[0]}"
+}
+
+cmd_status() {
+  local v=${1:-}; [ -n "$v" ] || die "name the video"
+  local d="src/videos/$v" p="public/$v"
+  has() { [ -e "$1" ] && echo true || echo false; }
+  local renders; renders=$(ls out/"${v}"_v*.mp4 out/videos/"${v}"/"${v}"_v*.mp4 2>/dev/null | grep -v "_upload" | xargs -n1 basename 2>/dev/null | tr '\n' ' ')
+  printf '{"video":"%s","folder":%s,"script":%s,"script_tts":%s,"voice":%s,"words":%s,"stills":%s,"renders":"%s"}\n' \
+    "$v" "$(has "$d")" "$(has "$d/script.txt")" "$(has "$d/script_tts.txt")" "$(has "$p/voice.wav")" \
+    "$(has "$d/words.json")" "$( [ -e "out/${v}_stills/sheet.jpg" ] || [ -e "out/videos/${v}/${v}_stills/sheet.jpg" ] && echo true || echo false)" "${renders% }"
+}
+
+c=${1:-help}; shift || true
+case "$c" in
+  script) [ -n "${1:-}" ] || die "usage: ./ricks script scripts/NN_slug.md"; "$PY" -I tools/script_check.py "$1" ;;
+  setup) cmd_setup ;; new) cmd_new "$@" ;; voice) cmd_voice "$@" ;; use-take) cmd_use_take "$@" ;;
+  words) cmd_words "$@" ;; check) cmd_check "$@" ;; flicker) cmd_flicker "$@" ;; stills) cmd_stills "$@" ;;
+  render) cmd_render "$@" ;; upload-copy) cmd_upload_copy "$@" ;; status) cmd_status "$@" ;; walls) cmd_walls "$@" ;; light) cmd_light "$@" ;; blank) cmd_blank "$@" ;; surfaces) cmd_surfaces "$@" ;;
+  blender) cmd_blender "$@" ;;
+  blenderset) "$PY" tools/blender_set_kit/cli.py "$@" ;;
+  meshy) [ "${1:-}" = import ] || die "usage: ./ricks meshy import <video> <name> [glb] [--tris N]"; shift
+         command -v blender >/dev/null || die "blender is not on the PATH"
+         blender -b --factory-startup --python-exit-code 1 -P tools/meshy_import.py -- "$@" 2>&1 | grep -E "^MESHY|Error|Traceback|usage|no "
+         exit "${PIPESTATUS[0]}" ;;
+  rule) cmd_rule "$@" ;; production) cmd_production "$@" ;; setspec) cmd_setspec "$@" ;; lookalike) cmd_lookalike "$@" ;;
+  sound) cmd_sound "$@" ;;
+  selftest) rc=0   # the acts and the gate maths with the look switch off and on, then the composite and its measures
+    for s in "" 0 1; do SZ=$s VIDEO=_template npx tsx --tsconfig src/videos/_template/tsconfig.json src/engine/check/bounce_selftest.ts 2>&1 | quiet_npx | sed "s/^BOUNCE SELFTEST/BOUNCE SELFTEST (SZ=${s:-story})/"; [ "${PIPESTATUS[0]}" = 0 ] || rc=1; done
+    "$PY" -I tools/check_sz_selftest.py | tail -1; [ "${PIPESTATUS[0]}" = 0 ] || rc=1
+    exit $rc ;;
+  archive) "$PY" tools/out_archive.py archive "$@" ;;
+  scout) "$PY" tools/story_scout.py "$@" ;;
+  *) sed -n '2,51p' "$0" | sed 's/^# \{0,1\}//' ;;
+esac

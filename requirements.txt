@@ -1,0 +1,5 @@
+# Python tools of the kit (word timing, checks, sound). Installed into .venv by ./setup.sh
+faster-whisper>=1.2
+numpy>=2.0
+pillow>=11.0
+httpx>=0.28

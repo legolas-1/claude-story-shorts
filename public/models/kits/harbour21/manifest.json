@@ -1,0 +1,462 @@
+{
+  "anchor.glb": {
+    "size_m": [
+      0.139,
+      1.5,
+      1.148
+    ],
+    "triangles": 784,
+    "nodes": {
+      "iron": 784
+    },
+    "kB": 19,
+    "notes": {
+      "frame": "upright, crown on y 0, arms spread along z, ring at the top"
+    }
+  },
+  "barrel.glb": {
+    "size_m": [
+      0.845,
+      0.9,
+      0.845
+    ],
+    "triangles": 764,
+    "nodes": {
+      "staves": 570,
+      "hoops": 194
+    },
+    "kB": 25,
+    "notes": {
+      "frame": "upright, centred, bottom on y 0"
+    }
+  },
+  "bicycle.glb": {
+    "size_m": [
+      1.75,
+      0.912,
+      0.603
+    ],
+    "triangles": 3050,
+    "nodes": {
+      "frame": 348,
+      "tyres": 614,
+      "saddle": 44,
+      "metal": 2044
+    },
+    "kB": 155,
+    "notes": {
+      "frame": "front wheel +x, tyres on y 0, centred",
+      "note": "grips share the tyre material"
+    }
+  },
+  "binoculars.glb": {
+    "size_m": [
+      0.239,
+      0.098,
+      0.18
+    ],
+    "triangles": 1984,
+    "nodes": {
+      "body": 597,
+      "brass": 1267,
+      "lens": 120
+    },
+    "kB": 64,
+    "notes": {
+      "forward_axis": "+x (objective lenses at +x, eyecups at -x)",
+      "lens_x": 0.1,
+      "frame": "barrels along x, side by side along z, centred, bottom on y 0"
+    }
+  },
+  "cart.glb": {
+    "size_m": [
+      2.4,
+      0.77,
+      1.214
+    ],
+    "triangles": 1868,
+    "nodes": {
+      "wood": 812,
+      "rails": 472,
+      "tyres": 480,
+      "iron": 104
+    },
+    "kB": 79,
+    "notes": {
+      "frame": "shafts +x, wheels on y 0, centred on the bbox (shafts included)",
+      "bed_top_y": 0.47,
+      "wheel_diameter_m": 0.6,
+      "bed_x_span_m": 1.11,
+      "note": "2.4 m is the whole cart with its shafts; the plank bed alone is shorter (bed_x_span_m)"
+    }
+  },
+  "lamp.glb": {
+    "size_m": [
+      0.691,
+      3.6,
+      0.491
+    ],
+    "triangles": 1442,
+    "nodes": {
+      "iron": 1434,
+      "glass": 8
+    },
+    "kB": 59,
+    "notes": {
+      "frame": "post on y 0, centred",
+      "glass_y": [
+        2.82,
+        3.22
+      ]
+    }
+  },
+  "rope.glb": {
+    "size_m": [
+      0.697,
+      0.349,
+      0.7
+    ],
+    "triangles": 1388,
+    "nodes": {
+      "rope": 1388
+    },
+    "kB": 82,
+    "notes": {
+      "frame": "lying flat, centred, bottom on y 0; the loose end trails out of the coil"
+    }
+  },
+  "rowboat_green.glb": {
+    "size_m": [
+      4.0,
+      1.227,
+      3.378
+    ],
+    "triangles": 928,
+    "nodes": {
+      "hull": 337,
+      "rim": 215,
+      "thwart": 24,
+      "oars": 244,
+      "iron": 108
+    },
+    "kB": 56,
+    "notes": {
+      "frame": "bow +x, keel on y 0, centred on the bbox with the oars out",
+      "hull_size_m": [
+        3.85,
+        0.75,
+        1.38
+      ],
+      "gunwale_y": 0.75,
+      "oar_blades_min_y": -0.06
+    }
+  },
+  "rowboat_orange.glb": {
+    "size_m": [
+      4.0,
+      1.227,
+      3.378
+    ],
+    "triangles": 928,
+    "nodes": {
+      "hull": 337,
+      "rim": 215,
+      "thwart": 24,
+      "oars": 244,
+      "iron": 108
+    },
+    "kB": 56,
+    "notes": {
+      "frame": "bow +x, keel on y 0, centred on the bbox with the oars out",
+      "hull_size_m": [
+        3.85,
+        0.75,
+        1.38
+      ],
+      "gunwale_y": 0.75,
+      "oar_blades_min_y": -0.06
+    }
+  },
+  "rowboat_purple.glb": {
+    "size_m": [
+      4.0,
+      1.227,
+      3.378
+    ],
+    "triangles": 928,
+    "nodes": {
+      "hull": 337,
+      "rim": 215,
+      "thwart": 24,
+      "oars": 244,
+      "iron": 108
+    },
+    "kB": 56,
+    "notes": {
+      "frame": "bow +x, keel on y 0, centred on the bbox with the oars out",
+      "hull_size_m": [
+        3.85,
+        0.75,
+        1.38
+      ],
+      "gunwale_y": 0.75,
+      "oar_blades_min_y": -0.06
+    }
+  },
+  "rowboat_yellow.glb": {
+    "size_m": [
+      4.0,
+      1.227,
+      3.378
+    ],
+    "triangles": 928,
+    "nodes": {
+      "hull": 337,
+      "rim": 215,
+      "thwart": 24,
+      "oars": 244,
+      "iron": 108
+    },
+    "kB": 56,
+    "notes": {
+      "frame": "bow +x, keel on y 0, centred on the bbox with the oars out",
+      "hull_size_m": [
+        3.85,
+        0.75,
+        1.38
+      ],
+      "gunwale_y": 0.75,
+      "oar_blades_min_y": -0.06
+    }
+  },
+  "ship.glb": {
+    "size_m": [
+      36.498,
+      30.138,
+      18.835
+    ],
+    "triangles": 24809,
+    "nodes": {
+      "hull": 3473,
+      "wale": 248,
+      "deck": 1872,
+      "mast": 5633,
+      "trim": 3330,
+      "wood": 3644,
+      "rope": 1632,
+      "iron": 3774,
+      "glass": 135,
+      "gold": 241,
+      "green": 388,
+      "cream": 439
+    },
+    "kB": 1247,
+    "notes": {
+      "frame": "bow +x, keel bottom on y 0, centred on the whole bbox (bowsprit included), file scale x0.987",
+      "hull_x_range": [
+        -16.99,
+        13.01
+      ],
+      "hull_beam_m": 9.92,
+      "deck_y_main": 2.14,
+      "waterline_y_suggested": 0.74,
+      "hull_widens_at_y": 0.7,
+      "masts": {
+        "fore": {
+          "x": 7.8,
+          "yards": [
+            {
+              "y": 7.71,
+              "half_span": 7.33
+            },
+            {
+              "y": 16.4,
+              "half_span": 5.35
+            },
+            {
+              "y": 16.79,
+              "half_span": 3.33
+            },
+            {
+              "y": 20.74,
+              "half_span": 2.38
+            }
+          ],
+          "top_y": 23.11
+        },
+        "main": {
+          "x": -1.09,
+          "yards": [
+            {
+              "y": 8.26,
+              "half_span": 9.45
+            },
+            {
+              "y": 19.72,
+              "half_span": 6.89
+            },
+            {
+              "y": 20.23,
+              "half_span": 4.3
+            },
+            {
+              "y": 25.45,
+              "half_span": 3.08
+            }
+          ],
+          "top_y": 30.14
+        },
+        "mizzen": {
+          "x": -10.81,
+          "yards": [
+            {
+              "y": 10.59,
+              "half_span": 5.88
+            },
+            {
+              "y": 18.95,
+              "half_span": 4.19
+            }
+          ],
+          "top_y": 22.28
+        }
+      },
+      "yards_squared_deg": {
+        "mizzen": 16.2,
+        "fore": 14.5,
+        "main": 14.4
+      },
+      "dropped": "sea, island, sky, clouds, birds, fish, far ships, water plane, the animation, captain + fishing pirate + sleeping pirate (with his head), all sails, the flag, the side braces, a yellow lantern card, the hammock. No skull emblem found in the download (the flag is a VR-showcase logo, the sails plain grey).",
+      "deck_by_x": [
+        {
+          "x": [
+            -18.0,
+            -16.0
+          ],
+          "main_y": 5.8,
+          "top_y": 5.8
+        },
+        {
+          "x": [
+            -16.0,
+            -14.0
+          ],
+          "main_y": 6.3,
+          "top_y": 7.0
+        },
+        {
+          "x": [
+            -14.0,
+            -12.0
+          ],
+          "main_y": 2.5,
+          "top_y": 6.2
+        },
+        {
+          "x": [
+            -12.0,
+            -10.0
+          ],
+          "main_y": 4.4,
+          "top_y": 5.2
+        },
+        {
+          "x": [
+            -10.0,
+            -8.0
+          ],
+          "main_y": 4.4,
+          "top_y": 4.6
+        },
+        {
+          "x": [
+            -8.0,
+            -6.0
+          ],
+          "main_y": 2.4,
+          "top_y": 2.4
+        },
+        {
+          "x": [
+            -6.0,
+            -4.0
+          ],
+          "main_y": 2.1,
+          "top_y": 2.3
+        },
+        {
+          "x": [
+            -4.0,
+            -2.0
+          ],
+          "main_y": 2.1,
+          "top_y": 3.1
+        },
+        {
+          "x": [
+            -2.0,
+            0.0
+          ],
+          "main_y": 2.1,
+          "top_y": 2.9
+        },
+        {
+          "x": [
+            0.0,
+            2.0
+          ],
+          "main_y": 2.1,
+          "top_y": 2.9
+        },
+        {
+          "x": [
+            2.0,
+            4.0
+          ],
+          "main_y": 2.1,
+          "top_y": 2.9
+        },
+        {
+          "x": [
+            4.0,
+            6.0
+          ],
+          "main_y": 2.7,
+          "top_y": 3.2
+        },
+        {
+          "x": [
+            6.0,
+            8.0
+          ],
+          "main_y": 2.9,
+          "top_y": 3.4
+        },
+        {
+          "x": [
+            8.0,
+            10.0
+          ],
+          "main_y": 3.2,
+          "top_y": 3.9
+        },
+        {
+          "x": [
+            10.0,
+            12.0
+          ],
+          "main_y": 3.4,
+          "top_y": 3.4
+        },
+        {
+          "x": [
+            12.0,
+            14.0
+          ],
+          "main_y": 3.9,
+          "top_y": 3.9
+        }
+      ]
+    }
+  }
+}

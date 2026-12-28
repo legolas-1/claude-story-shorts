@@ -1,0 +1,526 @@
+{
+ "about": "Video 23: what stands on the shore besides the town. One line per piece. kind: a code-built kind of shore23.py (deck_chair, windbreak, lobster_pot, net_rack, anchor, lifebuoy, sandcastle, hamper, oars), 'lib' (a library GLB, name), 'meshy' (a town model again, cut down to 'lite' of its triangles: model, hue), or a line (wrack, bunting). x, z in metres (three.js: x along the coast, z toward the land), yaw = three.js rotY, v = colour set, s = scale. Lanes (2026-12-23, camera round 3): nothing over 0.5 m between the lenses (x 7-11, z 5-7) and the captain, the inventor, the car's trucks and the stall; nothing within 1.2 m of anyone. After a change: rebuild the .blend and export (out/BOOTH_NOTE.md). The people layer reads this file too (src/videos/23_sea_train_long_legs/shore23.tsx).",
+ "items": [
+  {
+   "id": "shore_boat",
+   "group": "boat",
+   "kind": "meshy",
+   "model": "rowing_boat",
+   "hue": 200,
+   "x": -5.4,
+   "z": -1.0,
+   "yaw": 1.85,
+   "tilt": [
+    0.141,
+    0,
+    -0.143
+   ],
+   "lite": 0.15,
+   "y": -0.03
+  },
+  {
+   "id": "shore_oars",
+   "group": "boat",
+   "kind": "oars",
+   "x": -4.2,
+   "z": -2.2,
+   "yaw": 0.12
+  },
+  {
+   "id": "shore_anchor",
+   "group": "boat",
+   "kind": "anchor",
+   "x": -7.4,
+   "z": -1.9,
+   "yaw": 2.4
+  },
+  {
+   "id": "shore_rope_a",
+   "group": "boat",
+   "kind": "lib",
+   "name": "rope_coil",
+   "x": -7.0,
+   "z": 0.3,
+   "yaw": 0.7
+  },
+  {
+   "id": "shore_net",
+   "group": "nets",
+   "kind": "net_rack",
+   "x": -10.6,
+   "z": -0.4,
+   "yaw": 0.15
+  },
+  {
+   "id": "shore_pot_a",
+   "group": "nets",
+   "kind": "lobster_pot",
+   "x": -9.2,
+   "z": -1.5,
+   "yaw": 0.3,
+   "s": 1.25
+  },
+  {
+   "id": "shore_pot_b",
+   "group": "nets",
+   "kind": "lobster_pot",
+   "x": -9.9,
+   "z": -2.0,
+   "yaw": -0.6,
+   "s": 1.25
+  },
+  {
+   "id": "shore_pot_c",
+   "group": "nets",
+   "kind": "lobster_pot",
+   "x": -8.9,
+   "z": -2.2,
+   "yaw": 1.2,
+   "s": 1.25
+  },
+  {
+   "id": "shore_barrel_a",
+   "group": "nets",
+   "kind": "lib",
+   "name": "tar_barrel",
+   "x": -11.3,
+   "z": 1.2,
+   "yaw": 0.4
+  },
+  {
+   "id": "shore_cart",
+   "group": "wall",
+   "kind": "lib",
+   "name": "handcart",
+   "x": -6.4,
+   "z": 14.3,
+   "yaw": 0.5
+  },
+  {
+   "id": "shore_barrel_b",
+   "group": "wall",
+   "kind": "lib",
+   "name": "tar_barrel",
+   "x": -5.2,
+   "z": 15.0,
+   "yaw": 1.1
+  },
+  {
+   "id": "shore_barrel_c",
+   "group": "wall",
+   "kind": "lib",
+   "name": "tar_barrel",
+   "x": -4.7,
+   "z": 14.45,
+   "yaw": 2.3
+  },
+  {
+   "id": "shore_crate_a",
+   "group": "wall",
+   "kind": "lib",
+   "name": "crate21",
+   "x": -7.8,
+   "z": 15.0,
+   "yaw": 0.2
+  },
+  {
+   "id": "shore_lifebuoy",
+   "group": "stall",
+   "kind": "lifebuoy",
+   "x": 11.9,
+   "z": -1.3,
+   "yaw": -0.25
+  },
+  {
+   "id": "shore_windbreak_a",
+   "group": "camp",
+   "kind": "windbreak",
+   "x": 6.9,
+   "z": 11.5,
+   "yaw": 0.1,
+   "v": 1
+  },
+  {
+   "id": "shore_chair_a",
+   "group": "camp",
+   "kind": "deck_chair",
+   "x": 6.1,
+   "z": 10.3,
+   "yaw": 3.39,
+   "v": 0
+  },
+  {
+   "id": "shore_chair_b",
+   "group": "camp",
+   "kind": "deck_chair",
+   "x": 7.6,
+   "z": 10.2,
+   "yaw": 2.84,
+   "v": 2
+  },
+  {
+   "id": "shore_hamper",
+   "group": "camp",
+   "kind": "hamper",
+   "x": 6.9,
+   "z": 9.0,
+   "yaw": 0.2,
+   "v": 0
+  },
+  {
+   "id": "shore_beachset",
+   "group": "bathers",
+   "kind": "meshy",
+   "model": "beach_chairs",
+   "hue": 0,
+   "x": 16.4,
+   "z": 8.6,
+   "yaw": 3.3,
+   "lite": 0.25
+  },
+  {
+   "id": "shore_sandcastle",
+   "group": "bathers",
+   "kind": "sandcastle",
+   "x": 14.2,
+   "z": 7.3,
+   "yaw": 0.6
+  },
+  {
+   "id": "shore_chair_c",
+   "group": "bathers",
+   "kind": "deck_chair",
+   "x": 18.5,
+   "z": 7.9,
+   "yaw": 3.64,
+   "v": 3
+  },
+  {
+   "id": "shore_windbreak_b",
+   "group": "bathers",
+   "kind": "windbreak",
+   "x": 17.7,
+   "z": 10.7,
+   "yaw": -0.08,
+   "v": 0
+  },
+  {
+   "id": "shore_machine",
+   "group": "machine",
+   "kind": "meshy",
+   "model": "bathing_hut",
+   "hue": 0,
+   "x": -13.4,
+   "z": -0.6,
+   "yaw": 0.12,
+   "y": -0.05,
+   "lite": 0.15
+  },
+  {
+   "id": "shore_crate_b",
+   "group": "machine",
+   "kind": "lib",
+   "name": "crate21",
+   "x": -12.1,
+   "z": 1.0,
+   "yaw": 0.4
+  },
+  {
+   "id": "shore_bucket_a",
+   "group": "machine",
+   "kind": "lib",
+   "name": "bucket",
+   "x": -14.9,
+   "z": 0.3,
+   "yaw": 0
+  },
+  {
+   "id": "shore_pot_d",
+   "group": "east bank",
+   "kind": "lobster_pot",
+   "x": 18.3,
+   "z": -0.5,
+   "yaw": 0.5,
+   "s": 1.25
+  },
+  {
+   "id": "shore_pot_e",
+   "group": "east bank",
+   "kind": "lobster_pot",
+   "x": 19.0,
+   "z": 0.35,
+   "yaw": -0.4,
+   "s": 1.25
+  },
+  {
+   "id": "shore_rope_b",
+   "group": "east bank",
+   "kind": "lib",
+   "name": "rope_coil",
+   "x": 17.5,
+   "z": 0.3,
+   "yaw": 0.9
+  },
+  {
+   "id": "shore_bucket_b",
+   "group": "east bank",
+   "kind": "lib",
+   "name": "bucket",
+   "x": 19.5,
+   "z": -0.6,
+   "yaw": 0
+  },
+  {
+   "id": "shore_crate_c",
+   "group": "stall",
+   "kind": "lib",
+   "name": "crate21",
+   "x": 12.75,
+   "z": -1.95,
+   "yaw": 0.3
+  },
+  {
+   "id": "shore_barrel_d",
+   "group": "stall",
+   "kind": "lib",
+   "name": "tar_barrel",
+   "x": 13.15,
+   "z": -1.05,
+   "yaw": 0.7
+  },
+  {
+   "id": "shore_barrel_e",
+   "group": "stall",
+   "kind": "lib",
+   "name": "tar_barrel",
+   "x": 12.55,
+   "z": -0.85,
+   "yaw": 2.0
+  },
+  {
+   "id": "shore_pot_f",
+   "group": "water's edge",
+   "kind": "lobster_pot",
+   "x": 7.5,
+   "z": -3.4,
+   "yaw": 0.4,
+   "s": 1.25
+  },
+  {
+   "id": "shore_pot_g",
+   "group": "water's edge",
+   "kind": "lobster_pot",
+   "x": 8.15,
+   "z": -3.75,
+   "yaw": -0.7,
+   "s": 1.25
+  },
+  {
+   "id": "shore_pot_h",
+   "group": "wall",
+   "kind": "lobster_pot",
+   "x": -3.6,
+   "z": 15.1,
+   "yaw": 0.2,
+   "s": 1.25
+  },
+  {
+   "id": "wrack_line",
+   "group": "tide mark",
+   "kind": "wrack",
+   "x0": -24,
+   "x1": 24,
+   "z": 2.05,
+   "skip": [
+    [
+     -12.8,
+     -10.8
+    ],
+    [
+     -4.3,
+     -3.0
+    ],
+    [
+     -2.4,
+     2.4
+    ],
+    [
+     14.7,
+     17.3
+    ],
+    [
+     20.2,
+     22.8
+    ]
+   ]
+  },
+  {
+   "id": "wrack_low",
+   "group": "tide mark",
+   "kind": "wrack",
+   "x0": -13,
+   "x1": 13.5,
+   "z": -3.55,
+   "skip": [
+    [
+     -2.9,
+     2.4
+    ],
+    [
+     4.5,
+     8.8
+    ]
+   ]
+  },
+  {
+   "id": "bunting",
+   "group": "promenade",
+   "kind": "bunting",
+   "posts": [
+    [
+     -18,
+     4.75,
+     17.3
+    ],
+    [
+     -6,
+     4.75,
+     17.3
+    ],
+    [
+     6,
+     4.75,
+     17.3
+    ],
+    [
+     18,
+     4.75,
+     17.3
+    ]
+   ],
+   "sag": 0.6
+  },
+  {
+   "id": "shore_pot_i",
+   "group": "stall front",
+   "kind": "lobster_pot",
+   "x": 10.55,
+   "z": 1.55,
+   "yaw": 0.5,
+   "s": 1.25
+  },
+  {
+   "id": "shore_crate_d",
+   "group": "stall front",
+   "kind": "lib",
+   "name": "crate21",
+   "x": 10.95,
+   "z": 1.1,
+   "yaw": 0.35
+  },
+  {
+   "id": "shore_sandcastle_b",
+   "group": "stall front",
+   "kind": "sandcastle",
+   "x": 10.1,
+   "z": 2.15,
+   "yaw": -0.4
+  },
+  {
+   "id": "shore_rope_c",
+   "group": "foreground",
+   "kind": "lib",
+   "name": "rope_coil",
+   "x": 10.35,
+   "z": 3.85,
+   "yaw": 1.3
+  },
+  {
+   "id": "shore_pot_j",
+   "group": "foreground",
+   "kind": "lobster_pot",
+   "x": 10.8,
+   "z": 3.55,
+   "yaw": -0.9,
+   "s": 1.25
+  },
+  {
+   "id": "shore_anchor_b",
+   "group": "foreground",
+   "kind": "anchor",
+   "x": 11.0,
+   "z": 2.75,
+   "yaw": 0.9
+  },
+  {
+   "id": "shore_towel_a",
+   "group": "lens foreground",
+   "kind": "towel",
+   "x": 9.7,
+   "z": 4.0,
+   "yaw": 0.5,
+   "v": 0
+  },
+  {
+   "id": "shore_oars_b",
+   "group": "lens foreground",
+   "kind": "oars",
+   "x": 10.2,
+   "z": 7.15,
+   "yaw": 1.05
+  },
+  {
+   "id": "shore_bucket_c",
+   "group": "lens foreground",
+   "kind": "lib",
+   "name": "bucket",
+   "x": 9.05,
+   "z": 6.25,
+   "yaw": 0.4
+  },
+  {
+   "id": "shore_hamper_b",
+   "group": "lens foreground",
+   "kind": "hamper",
+   "x": 11.15,
+   "z": 4.55,
+   "yaw": 0.6,
+   "v": 1
+  },
+  {
+   "id": "shore_oars_c",
+   "group": "lens foreground",
+   "kind": "oars",
+   "x": 8.5,
+   "z": 2.9,
+   "yaw": 1.35
+  },
+  {
+   "id": "shore_towel_c",
+   "group": "lens foreground",
+   "kind": "towel",
+   "x": 10.6,
+   "z": 5.75,
+   "yaw": 0.9,
+   "v": 3
+  },
+  {
+   "id": "shore_pot_k",
+   "group": "lens foreground",
+   "kind": "lobster_pot",
+   "x": 11.55,
+   "z": 5.3,
+   "yaw": 0.8,
+   "s": 1.25
+  },
+  {
+   "id": "shore_towel_d",
+   "group": "lens foreground",
+   "kind": "towel",
+   "x": 9.65,
+   "z": 7.3,
+   "yaw": 0.25,
+   "v": 1
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+[hook] He tapes a sign to his own cash register: No receipt? Your groceries are FREE.
+[react] The cashier laughs so hard he has to sit down. "You're giving the store away now, boss?"
+[sell] You see, that cashier sells more than anyone in town, but the drawer is always short. A customer hands over a dollar. He smiles, opens the drawer, and never rings it up.
+[pocket] Ding. No sale. The dollar goes in his pocket.
+[tries] The owner has tried everything. Watching the door all day? That day, every sale rang up perfectly.
+[guard] A guard? Asleep by lunch.
+[mirror] A big mirror? The cashier winked at it.
+[sign] So now, all he has left is one little sign.
+[fake] The first customer doesn't even look up. Neither does the second. "See, boss? Nobody reads signs."
+[grandma] Then grandma reads it. "Young man. Where's my receipt?"
+[stare] Now every customer stares at the register. A whole line of hands, waiting for paper.
+[ring] Ring. Ring. Ring. He has to ring up every sale.
+[reveal] Real stores hang signs like this for exactly this reason. A cashier can skip a sale and keep the cash. The sign turns every customer into a free security guard.
+[twist] By Friday, the drawer holds twice the usual cash. And now the owner knows exactly how much was missing.

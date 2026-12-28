@@ -1,0 +1,495 @@
+{
+ "rows": [
+  {
+   "beat": "hook",
+   "gag": "the builder tightens the front leg with his spanner, a chock under the wheel",
+   "on": "He",
+   "camera": "low close, slow push",
+   "effects": "spanner clicks",
+   "sfx": "mech_move"
+  },
+  {
+   "beat": "hook",
+   "gag": "he downs the spanner, hands on hips, and smirks",
+   "on": "legs",
+   "camera": "hold",
+   "effects": "face change",
+   "sfx": ""
+  },
+  {
+   "beat": "hook",
+   "gag": "the train rolls down the beach on its long legs",
+   "on": "drove",
+   "camera": "pull back to the whole car",
+   "effects": "wheels turn",
+   "sfx": "mech_move"
+  },
+  {
+   "beat": "hook",
+   "gag": "the front wheels hit the sea",
+   "on": "sea",
+   "camera": "wide, slow push",
+   "effects": "splash at both legs",
+   "sfx": "wave_crash"
+  },
+  {
+   "beat": "stake",
+   "gag": "both owners point at the one booth",
+   "on": "one",
+   "camera": "whip, hold, slow push",
+   "effects": "sign ONE TICKET BOOTH",
+   "sfx": ""
+  },
+  {
+   "beat": "stake",
+   "gag": "the clerk hands over a ticket",
+   "on": "tickets",
+   "camera": "hold",
+   "effects": "the ticket changes hands",
+   "sfx": ""
+  },
+  {
+   "beat": "stake",
+   "gag": "two men, one hand each on the same counter",
+   "on": "two",
+   "camera": "whip to the booth front",
+   "effects": "the sign stays",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "stake",
+   "gag": "each lays a hand on his own chest, the clerk looks from one to the other",
+   "on": "want",
+   "camera": "hold",
+   "effects": "hands to chests",
+   "sfx": ""
+  },
+  {
+   "beat": "stake",
+   "gag": "the clerk shrugs between them",
+   "on": "booth",
+   "camera": "hold",
+   "effects": "shrug",
+   "sfx": ""
+  },
+  {
+   "beat": "stake",
+   "gag": "the two square up chest to chest",
+   "on": "race",
+   "camera": "whip to the coast, hold",
+   "effects": "sign THE RACE",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "stake",
+   "gag": "the builder points along the coast",
+   "on": "next",
+   "camera": "hold",
+   "effects": "curly arrow, sign NEXT BAY",
+   "sfx": ""
+  },
+  {
+   "beat": "stake",
+   "gag": "the prize sign over the booth",
+   "on": "keeps",
+   "camera": "hold",
+   "effects": "signs WINNER KEEPS THE BOOTH",
+   "sfx": ""
+  },
+  {
+   "beat": "rival",
+   "gag": "the captain on his foredeck, hand to chest, sweeps an arm over his ship",
+   "on": "captain",
+   "camera": "whip to the deck, hold",
+   "effects": "smoke from his pipe",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "rival",
+   "gag": "the whole steamer blows off steam",
+   "on": "steamer",
+   "camera": "move back over the water",
+   "effects": "steam puff, tag FASTEST ON THE COAST",
+   "sfx": ""
+  },
+  {
+   "beat": "rival",
+   "gag": "the captain turns his head to the sea",
+   "on": "takes",
+   "camera": "whip to the beach, hold",
+   "effects": "pipe smoke",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "rival",
+   "gag": "the train on its tall legs, the builder shows it off",
+   "on": "boy's",
+   "camera": "move past the captain the way he looks",
+   "effects": "the legs fill the frame",
+   "sfx": ""
+  },
+  {
+   "beat": "rival",
+   "gag": "the captain laughs and the pipe falls from his mouth",
+   "on": "drops",
+   "camera": "whip back to him, hold",
+   "effects": "pipe tumbles",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "rival",
+   "gag": "he catches the pipe",
+   "on": "pipe",
+   "camera": "hold",
+   "effects": "surprise face",
+   "sfx": ""
+  },
+  {
+   "beat": "rival",
+   "gag": "he wags the stem, then jabs it at the train",
+   "on": "swim",
+   "camera": "move back to show the train",
+   "effects": "jab",
+   "sfx": ""
+  },
+  {
+   "beat": "rival",
+   "gag": "the builder's flat face",
+   "on": "boy",
+   "camera": "hold",
+   "effects": "flat face",
+   "sfx": ""
+  },
+  {
+   "beat": "storm",
+   "gag": "the builder only looks, spanner in hand",
+   "on": "says",
+   "camera": "whip to the builder",
+   "effects": "flat face",
+   "sfx": ""
+  },
+  {
+   "beat": "storm",
+   "gag": "the squall breaks",
+   "on": "storm",
+   "camera": "whip, low wide",
+   "effects": "rain, dark sky",
+   "sfx": "wave_crash"
+  },
+  {
+   "beat": "storm",
+   "gag": "the wave hits the train",
+   "on": "knocks",
+   "camera": "move past the captain",
+   "effects": "the train tips",
+   "sfx": "wave_crash"
+  },
+  {
+   "beat": "storm",
+   "gag": "the train lies in the surf",
+   "on": "flat",
+   "camera": "hold",
+   "effects": "spray and foam",
+   "sfx": "wave_crash"
+  },
+  {
+   "beat": "storm",
+   "gag": "the captain hangs a sign on the wreck",
+   "on": "hangs",
+   "camera": "whip to dawn",
+   "effects": "the sign swings and settles",
+   "sfx": ""
+  },
+  {
+   "beat": "storm",
+   "gag": "the sign reads SCRAP IRON, FOR SALE",
+   "on": "sale",
+   "camera": "push in on the board",
+   "effects": "the board fills the frame",
+   "sfx": ""
+  },
+  {
+   "beat": "rebuild",
+   "gag": "the builder bolts on new legs",
+   "on": "bolts",
+   "camera": "whip to a close shot",
+   "effects": "spanner works",
+   "sfx": "mech_move"
+  },
+  {
+   "beat": "rebuild",
+   "gag": "the train rises on longer legs",
+   "on": "longer",
+   "camera": "move back to the whole car",
+   "effects": "sparks, the car lifts",
+   "sfx": "mech_move"
+  },
+  {
+   "beat": "race",
+   "gag": "the start line and the crowd",
+   "on": "day",
+   "camera": "whip, wide",
+   "effects": "RACE DAY banner",
+   "sfx": ""
+  },
+  {
+   "beat": "race",
+   "gag": "the steamer surges off",
+   "on": "thunders",
+   "camera": "slow push",
+   "effects": "smoke, bow wave",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "race",
+   "gag": "the train wades after it",
+   "on": "wades",
+   "camera": "slow push",
+   "effects": "foam at the legs",
+   "sfx": "wave_crash"
+  },
+  {
+   "beat": "race",
+   "gag": "mile one: ten feet",
+   "on": "ten",
+   "camera": "whip",
+   "effects": "striped pole, tag 10 FT DEEP",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "race",
+   "gag": "mile two: five feet",
+   "on": "five",
+   "camera": "same framing",
+   "effects": "striped pole, tag 5 FT DEEP",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "race",
+   "gag": "mile three: two feet",
+   "on": "two",
+   "n": 2,
+   "camera": "same framing",
+   "effects": "striped pole, tag 2 FT DEEP",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "stick",
+   "gag": "the waterline slides down the depth pole",
+   "on": "tide",
+   "camera": "whip, close, locked",
+   "effects": "tag TIDE GOING OUT, red arrow, wet band",
+   "sfx": ""
+  },
+  {
+   "beat": "stick",
+   "gag": "the pole reads one foot",
+   "on": "water",
+   "camera": "pull back",
+   "effects": "tag 1 FT DEEP",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "stick",
+   "gag": "she needs six feet, there is one",
+   "on": "too",
+   "camera": "locked",
+   "effects": "red arrow from NEEDS 6 FT to the water",
+   "sfx": ""
+  },
+  {
+   "beat": "stick",
+   "gag": "she runs aground, the captain is thrown onto the rail",
+   "on": "sticks",
+   "camera": "whip, locked",
+   "effects": "lurch, splash, sand cloud, cap flies",
+   "sfx": "wave_crash"
+  },
+  {
+   "beat": "stick",
+   "gag": "she is stuck",
+   "on": "in",
+   "camera": "locked",
+   "effects": "tag STUCK, slow heel",
+   "sfx": ""
+  },
+  {
+   "beat": "turn",
+   "gag": "her hull sits on the sand in a foot of water",
+   "on": "boat",
+   "camera": "whip, slow push",
+   "effects": "clear shallow water",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "turn",
+   "gag": "the level she needs",
+   "on": "needs",
+   "camera": "slow push",
+   "effects": "dashed line",
+   "sfx": "",
+   "n": 1
+  },
+  {
+   "beat": "turn",
+   "gag": "the gap from the water to that level",
+   "on": "deep",
+   "camera": "slow push",
+   "effects": "two-headed red arrow, tag NEEDS DEEP WATER",
+   "sfx": ""
+  },
+  {
+   "beat": "turn",
+   "gag": "the car stands on its rails on the sea bed",
+   "on": "train",
+   "camera": "whip, locked",
+   "effects": "rings round the stone blocks",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "turn",
+   "gag": "all it needs is under its wheels",
+   "on": "only",
+   "camera": "locked",
+   "effects": "red arrow, red stroke under the wheels",
+   "sfx": ""
+  },
+  {
+   "beat": "turn",
+   "gag": "needs only ground",
+   "on": "ground",
+   "camera": "locked",
+   "effects": "tag NEEDS ONLY GROUND",
+   "sfx": ""
+  },
+  {
+   "beat": "payoff",
+   "gag": "the captain looks down over his rail at the dry sand and NEEDS 6 FT",
+   "on": "sees",
+   "camera": "whip to the captain, slow push",
+   "effects": "leans over, then worried",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "payoff",
+   "gag": "the tall train wades past the stuck steamer",
+   "on": "strolls",
+   "camera": "move to the wide",
+   "effects": "drips off the legs",
+   "sfx": ""
+  },
+  {
+   "beat": "payoff",
+   "gag": "the captain begs, hands out",
+   "on": "begs",
+   "camera": "move to the captain",
+   "effects": "folded hands, then both out",
+   "sfx": ""
+  },
+  {
+   "beat": "payoff",
+   "gag": "the builder throws the sign back",
+   "on": "throws",
+   "camera": "whip to the builder, the lens flies with the sign",
+   "effects": "board and rope fly as one piece",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "payoff",
+   "gag": "the sign drops round the captain's neck",
+   "on": "back",
+   "camera": "the lens lands on the captain",
+   "effects": "impact star, the board swings",
+   "sfx": ""
+  },
+  {
+   "beat": "payoff",
+   "gag": "the builder gives the line back",
+   "on": "swim",
+   "camera": "whip to the builder close",
+   "effects": "small smile",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "karma",
+   "gag": "the official nails the notice to the train's leg, heading THE LAW OF ENGLAND",
+   "on": "England",
+   "camera": "whip to the leg, slow push",
+   "effects": "hammer blow, the sheet rolls open",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "karma",
+   "gag": "row CARRIES PEOPLE BY SEA",
+   "on": "carries",
+   "camera": "hold",
+   "effects": "the sheet rolls",
+   "sfx": ""
+  },
+  {
+   "beat": "karma",
+   "gag": "row = A SHIP with the painted train",
+   "on": "ship",
+   "camera": "hold",
+   "effects": "the builder double take",
+   "sfx": "",
+   "n": 1
+  },
+  {
+   "beat": "karma",
+   "gag": "row EVERY SHIP NEEDS",
+   "on": "every",
+   "camera": "hold",
+   "effects": "the sheet rolls",
+   "sfx": ""
+  },
+  {
+   "beat": "karma",
+   "gag": "row A LICENSED SEA CAPTAIN",
+   "on": "licensed",
+   "camera": "hold",
+   "effects": "the builder's face falls",
+   "sfx": ""
+  },
+  {
+   "beat": "karma",
+   "gag": "the builder slaps HIRED on the captain's sign",
+   "on": "hires",
+   "camera": "whip to the two men",
+   "effects": "impact, the board swings",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "karma",
+   "gag": "the captain sour at the wheel under CAPT. ON DUTY",
+   "on": "rest",
+   "camera": "whip to the wheel, medium",
+   "effects": "the wheel turns slowly",
+   "sfx": "air_woosh"
+  },
+  {
+   "beat": "karma",
+   "gag": "the builder shows him off with a look",
+   "on": "fastest",
+   "camera": "hold",
+   "effects": "head turn, proud",
+   "sfx": ""
+  },
+  {
+   "beat": "karma",
+   "gag": "the picture eases back to the whole train wading",
+   "on": "drives",
+   "camera": "pull back to the wide",
+   "effects": "water round the wheels",
+   "sfx": ""
+  },
+  {
+   "beat": "karma",
+   "gag": "a swimming cow overtakes the train",
+   "on": "Slow",
+   "camera": "wide, still",
+   "effects": "cow",
+   "sfx": ""
+  }
+ ]
+}
